@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "75fc292152c2af7e49795b517614d75155126788ce0084eacfa0e623fc2225c5",
+  "original_file_sha256": {
+    "suite.json": "2862076ccb1f5f866559e0f27d01f10f83c42969df9f0a3f305cdc5d81958d73",
+    "config.json": "353b2c308b45b2b9615f95a218f02ac345d83ed280af46f7664ca7c9bf85957e",
+    "catalog_snapshot.json": "45040427f5d5074133dbdda7ae10e849610b5088f7aafa705cb85edcd02a2ce5",
+    "ranking.csv": "d238aa3f4cb39cb6800906c3740f58c9fe6d957cd213fbce7dffeeded31d675d",
+    "summary.json": "46f22b8d52b91c52ac1722d50ddbeb1c451371a277a14e6c603bf238469fe57a",
+    "results.jsonl": "d0c5f3f42d71d8b5969f106b99b8452ef38cbc047bddfc908cd485972488d1b5",
+    "review.csv": "f10d57958d9b703fc2ef0a55e4e4ada277247ed4e41930016783dd6bc211a867",
+    "context_stress.json": "6c774cc920e8ca4684b1d86b63bf0f5eef18400d8a12b104a2a3d816a1587619",
+    "host.json": "57eeaf30d49cb18bb0550363f0e09fb1b329c3c5e3439a29aadd4f3eafecacd2"
+  },
+  "original_runner_sha256": "37d94e0346cb91b433a96dcc0944ebecf062d0d838c3adefb5a0fd1ea32cadc2"
+}

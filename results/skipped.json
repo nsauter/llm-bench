@@ -1,0 +1,42 @@
+[
+  {
+    "model": "qwen3-4b",
+    "mode": "off",
+    "reason": "Not supported according to /api/show"
+  },
+  {
+    "model": "ministral-3-3b",
+    "mode": "on",
+    "reason": "Not supported according to /api/show"
+  },
+  {
+    "model": "lfm2-8b-a1b",
+    "mode": "on",
+    "reason": "Not supported according to /api/show"
+  },
+  {
+    "model": "lfm2.5-8b",
+    "mode": "on",
+    "reason": "Not supported according to /api/show"
+  },
+  {
+    "model": "granite4-tiny-h",
+    "mode": "on",
+    "reason": "Not supported according to /api/show"
+  },
+  {
+    "model": "ministral-3-8b",
+    "mode": "on",
+    "reason": "Not supported according to /api/show"
+  },
+  {
+    "model": "gpt-oss-20b",
+    "mode": "off",
+    "reason": "Not supported according to /api/show"
+  },
+  {
+    "model": "inkling-2-mini",
+    "mode": "on",
+    "reason": "Not supported according to /api/show"
+  }
+]

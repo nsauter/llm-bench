@@ -1,0 +1,450 @@
+{
+  "occ-4b-q8": {
+    "status": "complete",
+    "index": 1,
+    "started_at": "2026-12-13T18:16:50.653858+00:00",
+    "finished_at": "2026-12-13T19:24:49.958779+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "spark-x2.6-4b": {
+    "status": "complete",
+    "index": 2,
+    "started_at": "2026-12-13T19:24:51.143097+00:00",
+    "finished_at": "2026-12-13T21:33:33.569097+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "lfm3-1.7b": {
+    "status": "complete",
+    "index": 3,
+    "started_at": "2026-12-13T21:33:35.028789+00:00",
+    "finished_at": "2026-12-13T21:54:15.534181+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3-4b-instruct": {
+    "status": "complete",
+    "index": 4,
+    "started_at": "2026-12-13T21:54:16.235713+00:00",
+    "finished_at": "2026-12-13T22:21:23.782806+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3-4b": {
+    "status": "complete",
+    "index": 5,
+    "started_at": "2026-12-13T22:21:24.874768+00:00",
+    "finished_at": "2026-12-13T23:49:00.076991+00:00",
+    "modes": [
+      "on"
+    ]
+  },
+  "nanbeige4.3-3b": {
+    "status": "complete",
+    "index": 6,
+    "started_at": "2026-12-13T23:49:01.227661+00:00",
+    "finished_at": "2026-12-14T01:41:21.866753+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "neohorse-4b": {
+    "status": "complete",
+    "index": 7,
+    "started_at": "2026-12-14T01:41:23.698178+00:00",
+    "finished_at": "2026-12-14T02:13:27.020642+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "agents-a1-4b": {
+    "status": "complete",
+    "index": 8,
+    "started_at": "2026-12-14T02:13:28.016736+00:00",
+    "finished_at": "2026-12-14T03:07:42.560095+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "nemotron-3-nano-4b": {
+    "status": "complete",
+    "index": 9,
+    "started_at": "2026-12-14T03:07:43.572071+00:00",
+    "finished_at": "2026-12-14T03:40:56.175703+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "granite4.2-3b": {
+    "status": "complete",
+    "index": 10,
+    "started_at": "2026-12-14T03:40:57.157757+00:00",
+    "finished_at": "2026-12-14T04:32:53.050773+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "minicpm5-2b": {
+    "status": "complete",
+    "index": 11,
+    "started_at": "2026-12-14T04:32:54.015422+00:00",
+    "finished_at": "2026-12-14T05:00:59.041448+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "gemma4-e2b": {
+    "status": "complete",
+    "index": 12,
+    "started_at": "2026-12-14T05:00:59.975241+00:00",
+    "finished_at": "2026-12-14T05:18:27.111646+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3.5-4b": {
+    "status": "complete",
+    "index": 13,
+    "started_at": "2026-12-14T05:18:28.019537+00:00",
+    "finished_at": "2026-12-14T06:04:24.787388+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "spark-x2.6-1.7b": {
+    "status": "complete",
+    "index": 14,
+    "started_at": "2026-12-14T06:04:25.834685+00:00",
+    "finished_at": "2026-12-14T06:51:51.416796+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "lfm2.5-2.6b": {
+    "status": "complete",
+    "index": 15,
+    "started_at": "2026-12-14T06:51:52.430276+00:00",
+    "finished_at": "2026-12-14T07:27:52.865591+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "ministral-3-3b": {
+    "status": "complete",
+    "index": 16,
+    "started_at": "2026-12-14T07:27:53.751284+00:00",
+    "finished_at": "2026-12-14T07:46:42.742918+00:00",
+    "modes": [
+      "off"
+    ]
+  },
+  "nemotron-bolt-e2b": {
+    "status": "complete",
+    "index": 17,
+    "started_at": "2026-12-14T07:46:43.733647+00:00",
+    "finished_at": "2026-12-14T08:07:55.778117+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "gemma4-e4b": {
+    "status": "complete",
+    "index": 18,
+    "started_at": "2026-12-14T08:07:56.593516+00:00",
+    "finished_at": "2026-12-14T08:33:35.929544+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "gemma4-12b-qat": {
+    "status": "complete",
+    "index": 19,
+    "started_at": "2026-12-14T08:33:37.263293+00:00",
+    "finished_at": "2026-12-14T09:52:07.316574+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "granite4.2-8b": {
+    "status": "complete",
+    "index": 20,
+    "started_at": "2026-12-14T09:52:08.625694+00:00",
+    "finished_at": "2026-12-14T12:11:17.420068+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "ornith-1.5-9b": {
+    "status": "complete",
+    "index": 21,
+    "started_at": "2026-12-14T12:11:21.940264+00:00",
+    "finished_at": "2026-12-14T12:51:38.282163+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3.5-9b": {
+    "status": "complete",
+    "index": 22,
+    "started_at": "2026-12-14T12:51:39.735479+00:00",
+    "finished_at": "2026-12-14T13:52:12.726283+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "mimo-v2.6-distill-9b": {
+    "status": "complete",
+    "index": 23,
+    "started_at": "2026-12-14T13:52:14.166871+00:00",
+    "finished_at": "2026-12-14T14:20:42.833002+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "neohorse-9b": {
+    "status": "complete",
+    "index": 24,
+    "started_at": "2026-12-14T14:20:44.241814+00:00",
+    "finished_at": "2026-12-14T14:56:19.660014+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3-vl-8b": {
+    "status": "complete",
+    "index": 25,
+    "started_at": "2026-12-14T14:56:20.999953+00:00",
+    "finished_at": "2026-12-14T19:52:38.374068+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "nemotron-bolt-e4b": {
+    "status": "complete",
+    "index": 26,
+    "started_at": "2026-12-14T19:52:39.994480+00:00",
+    "finished_at": "2026-12-14T20:24:19.996103+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "lfm2-8b-a1b": {
+    "status": "complete",
+    "index": 27,
+    "started_at": "2026-12-14T20:24:21.385135+00:00",
+    "finished_at": "2026-12-14T20:31:04.728342+00:00",
+    "modes": [
+      "off"
+    ]
+  },
+  "lfm2.5-8b": {
+    "status": "complete",
+    "index": 28,
+    "started_at": "2026-12-14T20:31:05.932806+00:00",
+    "finished_at": "2026-12-14T20:46:00.057007+00:00",
+    "modes": [
+      "off"
+    ]
+  },
+  "granite4-tiny-h": {
+    "status": "complete",
+    "index": 29,
+    "started_at": "2026-12-14T20:46:01.137596+00:00",
+    "finished_at": "2026-12-14T20:52:44.706323+00:00",
+    "modes": [
+      "off"
+    ]
+  },
+  "ministral-3-8b": {
+    "status": "complete",
+    "index": 30,
+    "started_at": "2026-12-14T20:52:45.874178+00:00",
+    "finished_at": "2026-12-14T21:31:10.836557+00:00",
+    "modes": [
+      "off"
+    ]
+  },
+  "bonsai-2-9b": {
+    "status": "complete",
+    "index": 31,
+    "started_at": "2026-12-14T21:31:12.105481+00:00",
+    "finished_at": "2026-12-14T22:15:15.234104+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "minicpm5-15b-a2.5b": {
+    "status": "complete",
+    "index": 32,
+    "started_at": "2026-12-14T22:15:16.350074+00:00",
+    "finished_at": "2026-12-14T23:00:54.672523+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "gemma4-26b": {
+    "status": "complete",
+    "index": 33,
+    "started_at": "2026-12-14T23:00:55.993513+00:00",
+    "finished_at": "2026-12-15T00:14:10.492596+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "gpt-oss-20b": {
+    "status": "complete",
+    "index": 34,
+    "started_at": "2026-12-15T00:14:13.593055+00:00",
+    "finished_at": "2026-12-15T00:54:35.701703+00:00",
+    "modes": [
+      "on"
+    ]
+  },
+  "qwen3-30b-instruct": {
+    "status": "complete",
+    "index": 35,
+    "started_at": "2026-12-15T00:54:36.928449+00:00",
+    "finished_at": "2026-12-15T02:03:32.533197+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3.6-35b": {
+    "status": "failed",
+    "index": 36,
+    "started_at": "2026-12-15T02:03:35.020100+00:00",
+    "error": "RuntimeError: 3 consecutive fatal API/timeout failures; remaining cases not scored",
+    "finished_at": "2026-12-15T06:08:51.471417+00:00"
+  },
+  "ornith-1.5-35b": {
+    "status": "failed",
+    "index": 37,
+    "started_at": "2026-12-15T06:08:57.808977+00:00",
+    "error": "RuntimeError: 3 consecutive fatal API/timeout failures; remaining cases not scored",
+    "finished_at": "2026-12-15T10:39:45.153944+00:00"
+  },
+  "nemotron-lightning-30b": {
+    "status": "failed",
+    "index": 38,
+    "started_at": "2026-12-15T10:39:51.834015+00:00",
+    "error": "RuntimeError: 3 consecutive fatal API/timeout failures; remaining cases not scored",
+    "finished_at": "2026-12-15T21:16:06.542284+00:00"
+  },
+  "bonsai-2.5-27b": {
+    "status": "failed",
+    "index": 39,
+    "started_at": "2026-12-15T21:25:01.711058+00:00",
+    "error": "RuntimeError: HTTP 500: {\"error\":\"unsupported tensor \\\"output.weight\\\" size overflows\"}",
+    "finished_at": "2026-12-15T21:28:34.511930+00:00"
+  },
+  "glm-4.7-flash": {
+    "status": "complete",
+    "index": 40,
+    "started_at": "2026-12-15T21:28:39.496046+00:00",
+    "finished_at": "2026-12-16T00:01:19.543421+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "lfm2.5-24b": {
+    "status": "complete",
+    "index": 41,
+    "started_at": "2026-12-16T00:01:22.040646+00:00",
+    "finished_at": "2026-12-16T01:10:33.019626+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3.8-27b": {
+    "status": "complete",
+    "index": 42,
+    "started_at": "2026-12-16T01:10:34.494789+00:00",
+    "finished_at": "2026-12-16T08:46:35.826876+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen4-35b-iq2-code": {
+    "status": "complete",
+    "index": 43,
+    "started_at": "2026-12-16T08:46:39.870106+00:00",
+    "finished_at": "2026-12-16T10:19:23.350264+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "inkling-2-mini": {
+    "status": "failed",
+    "index": 44,
+    "started_at": "2026-12-16T10:19:25.501137+00:00",
+    "error": "RuntimeError: 3 consecutive fatal API/timeout failures; remaining cases not scored",
+    "finished_at": "2026-12-16T13:51:52.352936+00:00"
+  },
+  "qwen3.5-4b-abliterated": {
+    "status": "complete",
+    "index": 45,
+    "started_at": "2026-12-16T13:51:57.008239+00:00",
+    "finished_at": "2026-12-16T14:24:22.507130+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "qwen3-4b-instruct-abliterated": {
+    "status": "complete",
+    "index": 46,
+    "started_at": "2026-12-16T14:24:23.533084+00:00",
+    "finished_at": "2026-12-16T14:56:42.609930+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  },
+  "mimo-9b-abliterated": {
+    "status": "complete",
+    "index": 47,
+    "started_at": "2026-12-16T14:56:43.881167+00:00",
+    "finished_at": "2026-12-16T15:27:13.469146+00:00",
+    "modes": [
+      "off",
+      "on"
+    ]
+  }
+}

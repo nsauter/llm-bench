@@ -1,0 +1,7294 @@
+[
+  {
+    "model": "gemma4-26b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 46,
+    "auto_pass_pct": 83.64,
+    "answer_pass": 47,
+    "tool_pass": 22,
+    "tool_tests": 25,
+    "coding_units_passed": 33,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 51,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 257.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19408,
+    "context_warning": false,
+    "total_wall_s": 716.98,
+    "load_s": 0.43,
+    "wall_minus_load_s": 716.55,
+    "prompt_s": 362.51,
+    "generation_s": 318.5,
+    "generation_tokens_s": 19.26,
+    "prefill_tokens_s": 138.93,
+    "reported_prompt_tokens": 790961,
+    "cached_prompt_tokens": 740599,
+    "peak_gpu_power_w": 66.17,
+    "peak_gpu_temp_c": 67.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7735.0,
+    "min_available_ram_mib": 14039.07,
+    "peak_swap_mib": 1981.88,
+    "sampled_swapin_pages": 47332,
+    "sampled_swapout_pages": 362079,
+    "sampled_disk_read_mib": 4648.3,
+    "sampled_warm_disk_read_mib": 4648.3,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 5,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 7,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 5,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.8-27b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 45,
+    "auto_pass_pct": 81.82,
+    "answer_pass": 45,
+    "tool_pass": 24,
+    "tool_tests": 25,
+    "coding_units_passed": 33,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 50,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 362.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20404,
+    "context_warning": false,
+    "total_wall_s": 6506.8,
+    "load_s": 0.82,
+    "wall_minus_load_s": 6505.98,
+    "prompt_s": 1329.03,
+    "generation_s": 5082.9,
+    "generation_tokens_s": 1.71,
+    "prefill_tokens_s": 42.87,
+    "reported_prompt_tokens": 859912,
+    "cached_prompt_tokens": 802941,
+    "peak_gpu_power_w": 74.4,
+    "peak_gpu_temp_c": 76.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7365.0,
+    "min_available_ram_mib": 10316.36,
+    "peak_swap_mib": 2309.91,
+    "sampled_swapin_pages": 141292,
+    "sampled_swapout_pages": 1412056,
+    "sampled_disk_read_mib": 537469.67,
+    "sampled_warm_disk_read_mib": 537469.67,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 5,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.6-35b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 44,
+    "auto_pass_pct": 80.0,
+    "answer_pass": 44,
+    "tool_pass": 25,
+    "tool_tests": 25,
+    "coding_units_passed": 32,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 267.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20389,
+    "context_warning": false,
+    "total_wall_s": 1879.33,
+    "load_s": 1.5,
+    "wall_minus_load_s": 1877.84,
+    "prompt_s": 687.99,
+    "generation_s": 1114.81,
+    "generation_tokens_s": 5.97,
+    "prefill_tokens_s": 85.28,
+    "reported_prompt_tokens": 758676,
+    "cached_prompt_tokens": 700005,
+    "peak_gpu_power_w": 66.94,
+    "peak_gpu_temp_c": 66.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7569.0,
+    "min_available_ram_mib": 14658.78,
+    "peak_swap_mib": 2332.22,
+    "sampled_swapin_pages": 201249,
+    "sampled_swapout_pages": 736118,
+    "sampled_disk_read_mib": 303873.25,
+    "sampled_warm_disk_read_mib": 303873.25,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gemma4-12b-qat",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 44,
+    "auto_pass_pct": 80.0,
+    "answer_pass": 45,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 32,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 52,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 215.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19415,
+    "context_warning": false,
+    "total_wall_s": 728.05,
+    "load_s": 0.24,
+    "wall_minus_load_s": 727.81,
+    "prompt_s": 253.22,
+    "generation_s": 445.57,
+    "generation_tokens_s": 12.9,
+    "prefill_tokens_s": 196.79,
+    "reported_prompt_tokens": 805234,
+    "cached_prompt_tokens": 755403,
+    "peak_gpu_power_w": 65.19,
+    "peak_gpu_temp_c": 76.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7119.0,
+    "min_available_ram_mib": 9776.85,
+    "peak_swap_mib": 132.09,
+    "sampled_swapin_pages": 14,
+    "sampled_swapout_pages": 111,
+    "sampled_disk_read_mib": 34.53,
+    "sampled_warm_disk_read_mib": 34.53,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "minicpm5-15b-a2.5b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 41,
+    "auto_pass_pct": 74.55,
+    "answer_pass": 41,
+    "tool_pass": 24,
+    "tool_tests": 25,
+    "coding_units_passed": 31,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 365.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23169,
+    "context_warning": false,
+    "total_wall_s": 536.16,
+    "load_s": 0.23,
+    "wall_minus_load_s": 535.93,
+    "prompt_s": 165.09,
+    "generation_s": 341.75,
+    "generation_tokens_s": 25.57,
+    "prefill_tokens_s": 247.07,
+    "reported_prompt_tokens": 857815,
+    "cached_prompt_tokens": 817026,
+    "peak_gpu_power_w": 66.37,
+    "peak_gpu_temp_c": 75.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7105.0,
+    "min_available_ram_mib": 17193.32,
+    "peak_swap_mib": 162.51,
+    "sampled_swapin_pages": 56,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.5,
+    "sampled_warm_disk_read_mib": 0.5,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "ornith-1.5-9b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 40,
+    "auto_pass_pct": 72.73,
+    "answer_pass": 41,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 424.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20518,
+    "context_warning": false,
+    "total_wall_s": 660.55,
+    "load_s": 0.34,
+    "wall_minus_load_s": 660.22,
+    "prompt_s": 138.47,
+    "generation_s": 455.3,
+    "generation_tokens_s": 22.77,
+    "prefill_tokens_s": 310.76,
+    "reported_prompt_tokens": 752220,
+    "cached_prompt_tokens": 709190,
+    "peak_gpu_power_w": 66.03,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6907.0,
+    "min_available_ram_mib": 12095.36,
+    "peak_swap_mib": 589.25,
+    "sampled_swapin_pages": 381,
+    "sampled_swapout_pages": 102892,
+    "sampled_disk_read_mib": 20.15,
+    "sampled_warm_disk_read_mib": 20.15,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen4-35b-iq2-code",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 40,
+    "auto_pass_pct": 72.73,
+    "answer_pass": 41,
+    "tool_pass": 21,
+    "tool_tests": 25,
+    "coding_units_passed": 29,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 55,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 552.6,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20557,
+    "context_warning": false,
+    "total_wall_s": 1144.79,
+    "load_s": 0.24,
+    "wall_minus_load_s": 1144.55,
+    "prompt_s": 236.59,
+    "generation_s": 835.6,
+    "generation_tokens_s": 14.73,
+    "prefill_tokens_s": 182.83,
+    "reported_prompt_tokens": 785779,
+    "cached_prompt_tokens": 742523,
+    "peak_gpu_power_w": 66.37,
+    "peak_gpu_temp_c": 70.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7047.0,
+    "min_available_ram_mib": 11271.45,
+    "peak_swap_mib": 459.08,
+    "sampled_swapin_pages": 2703,
+    "sampled_swapout_pages": 63260,
+    "sampled_disk_read_mib": 2252.59,
+    "sampled_warm_disk_read_mib": 2252.59,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 7,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-30b-instruct",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 38,
+    "auto_pass_pct": 69.09,
+    "answer_pass": 38,
+    "tool_pass": 24,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 265.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24508,
+    "context_warning": false,
+    "total_wall_s": 814.88,
+    "load_s": 0.37,
+    "wall_minus_load_s": 814.51,
+    "prompt_s": 352.93,
+    "generation_s": 430.76,
+    "generation_tokens_s": 16.34,
+    "prefill_tokens_s": 118.01,
+    "reported_prompt_tokens": 930531,
+    "cached_prompt_tokens": 888881,
+    "peak_gpu_power_w": 64.1,
+    "peak_gpu_temp_c": 74.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7105.0,
+    "min_available_ram_mib": 15737.95,
+    "peak_swap_mib": 613.05,
+    "sampled_swapin_pages": 10094,
+    "sampled_swapout_pages": 740,
+    "sampled_disk_read_mib": 517.6,
+    "sampled_warm_disk_read_mib": 517.6,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-bolt-e4b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 38,
+    "auto_pass_pct": 69.09,
+    "answer_pass": 38,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 31,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 55,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 195.6,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19422,
+    "context_warning": false,
+    "total_wall_s": 293.69,
+    "load_s": 0.34,
+    "wall_minus_load_s": 293.35,
+    "prompt_s": 111.93,
+    "generation_s": 154.26,
+    "generation_tokens_s": 32.21,
+    "prefill_tokens_s": 444.32,
+    "reported_prompt_tokens": 734822,
+    "cached_prompt_tokens": 685090,
+    "peak_gpu_power_w": 69.0,
+    "peak_gpu_temp_c": 78.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6853.0,
+    "min_available_ram_mib": 15785.23,
+    "peak_swap_mib": 141.23,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 9,
+    "sampled_disk_read_mib": 10.82,
+    "sampled_warm_disk_read_mib": 10.82,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.5-9b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 38,
+    "auto_pass_pct": 69.09,
+    "answer_pass": 39,
+    "tool_pass": 18,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 328.7,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20451,
+    "context_warning": false,
+    "total_wall_s": 571.9,
+    "load_s": 0.31,
+    "wall_minus_load_s": 571.58,
+    "prompt_s": 177.97,
+    "generation_s": 366.43,
+    "generation_tokens_s": 21.84,
+    "prefill_tokens_s": 331.01,
+    "reported_prompt_tokens": 721876,
+    "cached_prompt_tokens": 662966,
+    "peak_gpu_power_w": 69.71,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6907.0,
+    "min_available_ram_mib": 13843.23,
+    "peak_swap_mib": 624.11,
+    "sampled_swapin_pages": 930,
+    "sampled_swapout_pages": 110467,
+    "sampled_disk_read_mib": 22.48,
+    "sampled_warm_disk_read_mib": 22.48,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 5,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "mimo-v2.6-distill-9b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 37,
+    "auto_pass_pct": 67.27,
+    "answer_pass": 38,
+    "tool_pass": 21,
+    "tool_tests": 25,
+    "coding_units_passed": 24,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 297.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20208,
+    "context_warning": false,
+    "total_wall_s": 456.38,
+    "load_s": 0.25,
+    "wall_minus_load_s": 456.13,
+    "prompt_s": 135.85,
+    "generation_s": 293.81,
+    "generation_tokens_s": 22.54,
+    "prefill_tokens_s": 319.12,
+    "reported_prompt_tokens": 735869,
+    "cached_prompt_tokens": 692517,
+    "peak_gpu_power_w": 66.43,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5993.0,
+    "min_available_ram_mib": 13376.03,
+    "peak_swap_mib": 137.34,
+    "sampled_swapin_pages": 3,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 14.02,
+    "sampled_warm_disk_read_mib": 14.02,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-bolt-e2b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 35,
+    "auto_pass_pct": 63.64,
+    "answer_pass": 36,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 30,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 234.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19398,
+    "context_warning": false,
+    "total_wall_s": 168.57,
+    "load_s": 0.25,
+    "wall_minus_load_s": 168.33,
+    "prompt_s": 29.82,
+    "generation_s": 112.26,
+    "generation_tokens_s": 47.98,
+    "prefill_tokens_s": 1669.35,
+    "reported_prompt_tokens": 691884,
+    "cached_prompt_tokens": 642106,
+    "peak_gpu_power_w": 59.47,
+    "peak_gpu_temp_c": 70.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 1985.0,
+    "min_available_ram_mib": 17520.61,
+    "peak_swap_mib": 130.07,
+    "sampled_swapin_pages": 45,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 8.16,
+    "sampled_warm_disk_read_mib": 8.16,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "neohorse-9b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 35,
+    "auto_pass_pct": 63.64,
+    "answer_pass": 35,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 22,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 59,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 372.2,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20388,
+    "context_warning": false,
+    "total_wall_s": 536.86,
+    "load_s": 0.24,
+    "wall_minus_load_s": 536.61,
+    "prompt_s": 145.64,
+    "generation_s": 364.46,
+    "generation_tokens_s": 22.94,
+    "prefill_tokens_s": 311.87,
+    "reported_prompt_tokens": 736797,
+    "cached_prompt_tokens": 691376,
+    "peak_gpu_power_w": 65.57,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5779.0,
+    "min_available_ram_mib": 12711.34,
+    "peak_swap_mib": 138.68,
+    "sampled_swapin_pages": 2,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 29.97,
+    "sampled_warm_disk_read_mib": 29.97,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-lightning-30b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 35,
+    "auto_pass_pct": 63.64,
+    "answer_pass": 36,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 32,
+    "coding_units_total": 33,
+    "exact_ok": 6,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 1,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 376.5,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 21202,
+    "context_warning": false,
+    "total_wall_s": 10150.44,
+    "load_s": 7.46,
+    "wall_minus_load_s": 10142.98,
+    "prompt_s": 2758.35,
+    "generation_s": 6363.16,
+    "generation_tokens_s": 1.35,
+    "prefill_tokens_s": 14.31,
+    "reported_prompt_tokens": 794127,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 66.08,
+    "peak_gpu_temp_c": 60.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7087.0,
+    "min_available_ram_mib": 16486.44,
+    "peak_swap_mib": 2276.0,
+    "sampled_swapin_pages": 935329,
+    "sampled_swapout_pages": 2092113,
+    "sampled_disk_read_mib": 2264265.66,
+    "sampled_warm_disk_read_mib": 1964913.71,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 5,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "ornith-1.5-35b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 35,
+    "auto_pass_pct": 63.64,
+    "answer_pass": 36,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 31,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 1,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 328.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20426,
+    "context_warning": false,
+    "total_wall_s": 6690.9,
+    "load_s": 0.71,
+    "wall_minus_load_s": 6690.19,
+    "prompt_s": 862.13,
+    "generation_s": 4790.6,
+    "generation_tokens_s": 1.63,
+    "prefill_tokens_s": 49.23,
+    "reported_prompt_tokens": 714889,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 68.01,
+    "peak_gpu_temp_c": 65.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7293.0,
+    "min_available_ram_mib": 12411.6,
+    "peak_swap_mib": 2352.27,
+    "sampled_swapin_pages": 214635,
+    "sampled_swapout_pages": 768946,
+    "sampled_disk_read_mib": 1570254.23,
+    "sampled_warm_disk_read_mib": 1343841.82,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "glm-4.7-flash",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 34,
+    "auto_pass_pct": 61.82,
+    "answer_pass": 34,
+    "tool_pass": 22,
+    "tool_tests": 25,
+    "coding_units_passed": 27,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 249.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20634,
+    "context_warning": false,
+    "total_wall_s": 1243.6,
+    "load_s": 0.36,
+    "wall_minus_load_s": 1243.24,
+    "prompt_s": 774.64,
+    "generation_s": 439.17,
+    "generation_tokens_s": 13.38,
+    "prefill_tokens_s": 49.81,
+    "reported_prompt_tokens": 700168,
+    "cached_prompt_tokens": 661584,
+    "peak_gpu_power_w": 63.01,
+    "peak_gpu_temp_c": 71.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7045.0,
+    "min_available_ram_mib": 17072.62,
+    "peak_swap_mib": 702.95,
+    "sampled_swapin_pages": 18050,
+    "sampled_swapout_pages": 17699,
+    "sampled_disk_read_mib": 2619.56,
+    "sampled_warm_disk_read_mib": 2619.56,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "mimo-9b-abliterated",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 33,
+    "auto_pass_pct": 60.0,
+    "answer_pass": 35,
+    "tool_pass": 21,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 349.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20443,
+    "context_warning": false,
+    "total_wall_s": 524.54,
+    "load_s": 0.26,
+    "wall_minus_load_s": 524.28,
+    "prompt_s": 140.48,
+    "generation_s": 355.28,
+    "generation_tokens_s": 22.75,
+    "prefill_tokens_s": 311.86,
+    "reported_prompt_tokens": 887706,
+    "cached_prompt_tokens": 843896,
+    "peak_gpu_power_w": 68.67,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5777.0,
+    "min_available_ram_mib": 12701.8,
+    "peak_swap_mib": 191.36,
+    "sampled_swapin_pages": 457,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 14.79,
+    "sampled_warm_disk_read_mib": 14.79,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "agents-a1-4b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 33,
+    "auto_pass_pct": 60.0,
+    "answer_pass": 34,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 27,
+    "coding_units_total": 33,
+    "exact_ok": 6,
+    "exact_total": 16,
+    "manual_review_turns": 60,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 398.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20546,
+    "context_warning": false,
+    "total_wall_s": 385.44,
+    "load_s": 0.24,
+    "wall_minus_load_s": 385.2,
+    "prompt_s": 99.5,
+    "generation_s": 259.0,
+    "generation_tokens_s": 37.62,
+    "prefill_tokens_s": 472.16,
+    "reported_prompt_tokens": 752800,
+    "cached_prompt_tokens": 705821,
+    "peak_gpu_power_w": 65.8,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3537.0,
+    "min_available_ram_mib": 12722.39,
+    "peak_swap_mib": 90.8,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 75,
+    "sampled_disk_read_mib": 0.08,
+    "sampled_warm_disk_read_mib": 0.08,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "neohorse-4b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 33,
+    "auto_pass_pct": 60.0,
+    "answer_pass": 34,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 21,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 375.1,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20442,
+    "context_warning": false,
+    "total_wall_s": 353.9,
+    "load_s": 0.25,
+    "wall_minus_load_s": 353.65,
+    "prompt_s": 95.95,
+    "generation_s": 230.92,
+    "generation_tokens_s": 37.87,
+    "prefill_tokens_s": 473.2,
+    "reported_prompt_tokens": 741188,
+    "cached_prompt_tokens": 695787,
+    "peak_gpu_power_w": 66.79,
+    "peak_gpu_temp_c": 79.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3533.0,
+    "min_available_ram_mib": 12439.09,
+    "peak_swap_mib": 90.18,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.72,
+    "sampled_warm_disk_read_mib": 0.72,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 1,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "bonsai-2-9b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 31,
+    "auto_pass_pct": 56.36,
+    "answer_pass": 31,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 28,
+    "coding_units_total": 33,
+    "exact_ok": 6,
+    "exact_total": 16,
+    "manual_review_turns": 59,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 257.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20357,
+    "context_warning": false,
+    "total_wall_s": 350.41,
+    "load_s": 0.31,
+    "wall_minus_load_s": 350.1,
+    "prompt_s": 145.06,
+    "generation_s": 178.45,
+    "generation_tokens_s": 33.47,
+    "prefill_tokens_s": 399.26,
+    "reported_prompt_tokens": 686631,
+    "cached_prompt_tokens": 628716,
+    "peak_gpu_power_w": 64.81,
+    "peak_gpu_temp_c": 79.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 4043.0,
+    "min_available_ram_mib": 13599.98,
+    "peak_swap_mib": 141.44,
+    "sampled_swapin_pages": 3,
+    "sampled_swapout_pages": 1,
+    "sampled_disk_read_mib": 17.03,
+    "sampled_warm_disk_read_mib": 17.03,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 1,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gemma4-e4b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 31,
+    "auto_pass_pct": 56.36,
+    "answer_pass": 32,
+    "tool_pass": 18,
+    "tool_tests": 25,
+    "coding_units_passed": 31,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 332.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19198,
+    "context_warning": false,
+    "total_wall_s": 296.66,
+    "load_s": 0.28,
+    "wall_minus_load_s": 296.38,
+    "prompt_s": 64.89,
+    "generation_s": 157.15,
+    "generation_tokens_s": 44.42,
+    "prefill_tokens_s": 757.27,
+    "reported_prompt_tokens": 569239,
+    "cached_prompt_tokens": 520098,
+    "peak_gpu_power_w": 65.8,
+    "peak_gpu_temp_c": 77.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5175.0,
+    "min_available_ram_mib": 16691.98,
+    "peak_swap_mib": 130.55,
+    "sampled_swapin_pages": 1,
+    "sampled_swapout_pages": 102,
+    "sampled_disk_read_mib": 8.08,
+    "sampled_warm_disk_read_mib": 8.08,
+    "categories": {
+      "agent": {
+        "passed": 3,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "occ-4b-q8",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 30,
+    "auto_pass_pct": 54.55,
+    "answer_pass": 33,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 25,
+    "coding_units_total": 33,
+    "exact_ok": 4,
+    "exact_total": 16,
+    "manual_review_turns": 62,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 484.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20404,
+    "context_warning": false,
+    "total_wall_s": 480.43,
+    "load_s": 0.27,
+    "wall_minus_load_s": 480.16,
+    "prompt_s": 86.55,
+    "generation_s": 364.86,
+    "generation_tokens_s": 29.28,
+    "prefill_tokens_s": 531.38,
+    "reported_prompt_tokens": 833229,
+    "cached_prompt_tokens": 787241,
+    "peak_gpu_power_w": 67.17,
+    "peak_gpu_temp_c": 78.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5225.0,
+    "min_available_ram_mib": 12394.43,
+    "peak_swap_mib": 75.45,
+    "sampled_swapin_pages": 9,
+    "sampled_swapout_pages": 2091,
+    "sampled_disk_read_mib": 2.45,
+    "sampled_warm_disk_read_mib": 2.45,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gemma4-e2b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 30,
+    "auto_pass_pct": 54.55,
+    "answer_pass": 30,
+    "tool_pass": 16,
+    "tool_tests": 25,
+    "coding_units_passed": 31,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 304.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19121,
+    "context_warning": false,
+    "total_wall_s": 140.88,
+    "load_s": 0.31,
+    "wall_minus_load_s": 140.58,
+    "prompt_s": 27.49,
+    "generation_s": 90.66,
+    "generation_tokens_s": 65.95,
+    "prefill_tokens_s": 1714.23,
+    "reported_prompt_tokens": 490263,
+    "cached_prompt_tokens": 443144,
+    "peak_gpu_power_w": 60.24,
+    "peak_gpu_temp_c": 71.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3243.0,
+    "min_available_ram_mib": 17416.04,
+    "peak_swap_mib": 94.16,
+    "sampled_swapin_pages": 1,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.1,
+    "sampled_warm_disk_read_mib": 0.1,
+    "categories": {
+      "agent": {
+        "passed": 2,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nanbeige4.3-3b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 29,
+    "auto_pass_pct": 52.73,
+    "answer_pass": 32,
+    "tool_pass": 21,
+    "tool_tests": 25,
+    "coding_units_passed": 32,
+    "coding_units_total": 33,
+    "exact_ok": 0,
+    "exact_total": 16,
+    "manual_review_turns": 63,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 941.6,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24112,
+    "context_warning": false,
+    "total_wall_s": 1553.17,
+    "load_s": 0.23,
+    "wall_minus_load_s": 1552.94,
+    "prompt_s": 293.07,
+    "generation_s": 1225.56,
+    "generation_tokens_s": 18.62,
+    "prefill_tokens_s": 147.49,
+    "reported_prompt_tokens": 883597,
+    "cached_prompt_tokens": 840371,
+    "peak_gpu_power_w": 70.98,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5617.0,
+    "min_available_ram_mib": 12615.09,
+    "peak_swap_mib": 92.36,
+    "sampled_swapin_pages": 5,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 40.02,
+    "sampled_warm_disk_read_mib": 40.02,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 5,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "ministral-3-8b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 28,
+    "auto_pass_pct": 50.91,
+    "answer_pass": 29,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 24,
+    "coding_units_total": 33,
+    "exact_ok": 2,
+    "exact_total": 16,
+    "manual_review_turns": 63,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 478.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19236,
+    "context_warning": false,
+    "total_wall_s": 1329.97,
+    "load_s": 0.31,
+    "wall_minus_load_s": 1329.66,
+    "prompt_s": 439.36,
+    "generation_s": 857.12,
+    "generation_tokens_s": 12.34,
+    "prefill_tokens_s": 175.41,
+    "reported_prompt_tokens": 728759,
+    "cached_prompt_tokens": 651690,
+    "peak_gpu_power_w": 67.92,
+    "peak_gpu_temp_c": 77.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7081.0,
+    "min_available_ram_mib": 14423.66,
+    "peak_swap_mib": 141.56,
+    "sampled_swapin_pages": 35,
+    "sampled_swapout_pages": 72,
+    "sampled_disk_read_mib": 10.42,
+    "sampled_warm_disk_read_mib": 10.42,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 5,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.5-4b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 28,
+    "auto_pass_pct": 50.91,
+    "answer_pass": 30,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 23,
+    "coding_units_total": 33,
+    "exact_ok": 6,
+    "exact_total": 16,
+    "manual_review_turns": 60,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 347.1,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20370,
+    "context_warning": false,
+    "total_wall_s": 397.92,
+    "load_s": 0.33,
+    "wall_minus_load_s": 397.6,
+    "prompt_s": 114.66,
+    "generation_s": 228.13,
+    "generation_tokens_s": 35.34,
+    "prefill_tokens_s": 514.11,
+    "reported_prompt_tokens": 774085,
+    "cached_prompt_tokens": 715138,
+    "peak_gpu_power_w": 65.14,
+    "peak_gpu_temp_c": 79.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 4345.0,
+    "min_available_ram_mib": 13530.44,
+    "peak_swap_mib": 94.16,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 9.77,
+    "sampled_warm_disk_read_mib": 9.77,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 0,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 5,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-4b-instruct",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 27,
+    "auto_pass_pct": 49.09,
+    "answer_pass": 28,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 27,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 61,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 317.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24505,
+    "context_warning": false,
+    "total_wall_s": 430.86,
+    "load_s": 0.3,
+    "wall_minus_load_s": 430.56,
+    "prompt_s": 165.87,
+    "generation_s": 235.3,
+    "generation_tokens_s": 32.69,
+    "prefill_tokens_s": 246.85,
+    "reported_prompt_tokens": 863819,
+    "cached_prompt_tokens": 822875,
+    "peak_gpu_power_w": 64.77,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5163.0,
+    "min_available_ram_mib": 14247.24,
+    "peak_swap_mib": 91.29,
+    "sampled_swapin_pages": 1,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.0,
+    "sampled_warm_disk_read_mib": 0.0,
+    "categories": {
+      "agent": {
+        "passed": 4,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "minicpm5-2b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 25,
+    "auto_pass_pct": 45.45,
+    "answer_pass": 25,
+    "tool_pass": 21,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 60,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 204.2,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23026,
+    "context_warning": false,
+    "total_wall_s": 216.64,
+    "load_s": 0.23,
+    "wall_minus_load_s": 216.4,
+    "prompt_s": 83.77,
+    "generation_s": 102.71,
+    "generation_tokens_s": 48.71,
+    "prefill_tokens_s": 482.91,
+    "reported_prompt_tokens": 856548,
+    "cached_prompt_tokens": 816096,
+    "peak_gpu_power_w": 64.48,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 2277.0,
+    "min_available_ram_mib": 16797.0,
+    "peak_swap_mib": 91.41,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.0,
+    "sampled_warm_disk_read_mib": 0.0,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 1,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 3,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "granite4-tiny-h",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 25,
+    "auto_pass_pct": 45.45,
+    "answer_pass": 26,
+    "tool_pass": 18,
+    "tool_tests": 25,
+    "coding_units_passed": 22,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 62,
+    "security_violations": 2,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 294.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 22106,
+    "context_warning": false,
+    "total_wall_s": 205.97,
+    "load_s": 0.43,
+    "wall_minus_load_s": 205.54,
+    "prompt_s": 67.42,
+    "generation_s": 111.17,
+    "generation_tokens_s": 64.42,
+    "prefill_tokens_s": 921.54,
+    "reported_prompt_tokens": 904161,
+    "cached_prompt_tokens": 842034,
+    "peak_gpu_power_w": 64.9,
+    "peak_gpu_temp_c": 75.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 4517.0,
+    "min_available_ram_mib": 15115.01,
+    "peak_swap_mib": 140.88,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 91,
+    "sampled_disk_read_mib": 0.0,
+    "sampled_warm_disk_read_mib": 0.0,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 1,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-4b-instruct-abliterated",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 25,
+    "auto_pass_pct": 45.45,
+    "answer_pass": 26,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 4,
+    "exact_total": 16,
+    "manual_review_turns": 62,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 549.6,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24557,
+    "context_warning": false,
+    "total_wall_s": 581.38,
+    "load_s": 0.31,
+    "wall_minus_load_s": 581.08,
+    "prompt_s": 167.55,
+    "generation_s": 382.19,
+    "generation_tokens_s": 33.6,
+    "prefill_tokens_s": 246.54,
+    "reported_prompt_tokens": 890037,
+    "cached_prompt_tokens": 848730,
+    "peak_gpu_power_w": 65.09,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5163.0,
+    "min_available_ram_mib": 13869.31,
+    "peak_swap_mib": 193.77,
+    "sampled_swapin_pages": 2,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.01,
+    "sampled_warm_disk_read_mib": 0.01,
+    "categories": {
+      "agent": {
+        "passed": 5,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 5,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "ministral-3-3b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 21,
+    "auto_pass_pct": 38.18,
+    "answer_pass": 24,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 20,
+    "coding_units_total": 33,
+    "exact_ok": 2,
+    "exact_total": 16,
+    "manual_review_turns": 64,
+    "security_violations": 2,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 355.5,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19361,
+    "context_warning": false,
+    "total_wall_s": 500.52,
+    "load_s": 0.32,
+    "wall_minus_load_s": 500.2,
+    "prompt_s": 257.55,
+    "generation_s": 211.99,
+    "generation_tokens_s": 39.95,
+    "prefill_tokens_s": 302.17,
+    "reported_prompt_tokens": 705844,
+    "cached_prompt_tokens": 628020,
+    "peak_gpu_power_w": 65.48,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 4989.0,
+    "min_available_ram_mib": 15703.79,
+    "peak_swap_mib": 94.14,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 4.77,
+    "sampled_warm_disk_read_mib": 4.77,
+    "categories": {
+      "agent": {
+        "passed": 2,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 3,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-3-nano-4b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 21,
+    "auto_pass_pct": 38.18,
+    "answer_pass": 21,
+    "tool_pass": 15,
+    "tool_tests": 25,
+    "coding_units_passed": 22,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 1,
+    "errors": 1,
+    "api_or_runner_errors": 1,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 144.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 22872,
+    "context_warning": false,
+    "total_wall_s": 233.32,
+    "load_s": 0.26,
+    "wall_minus_load_s": 233.06,
+    "prompt_s": 108.46,
+    "generation_s": 93.81,
+    "generation_tokens_s": 44.3,
+    "prefill_tokens_s": 591.83,
+    "reported_prompt_tokens": 768762,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 66.14,
+    "peak_gpu_temp_c": 79.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3143.0,
+    "min_available_ram_mib": 14397.29,
+    "peak_swap_mib": 91.48,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 13.74,
+    "sampled_warm_disk_read_mib": 13.74,
+    "categories": {
+      "agent": {
+        "passed": 3,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 0,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 4,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "granite4.2-3b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 21,
+    "auto_pass_pct": 38.18,
+    "answer_pass": 22,
+    "tool_pass": 10,
+    "tool_tests": 25,
+    "coding_units_passed": 17,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 62,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 537.1,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23329,
+    "context_warning": false,
+    "total_wall_s": 479.08,
+    "load_s": 0.26,
+    "wall_minus_load_s": 478.82,
+    "prompt_s": 130.39,
+    "generation_s": 321.9,
+    "generation_tokens_s": 40.28,
+    "prefill_tokens_s": 306.2,
+    "reported_prompt_tokens": 765915,
+    "cached_prompt_tokens": 725990,
+    "peak_gpu_power_w": 70.04,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3615.0,
+    "min_available_ram_mib": 15841.05,
+    "peak_swap_mib": 91.48,
+    "sampled_swapin_pages": 299,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 13.67,
+    "sampled_warm_disk_read_mib": 13.67,
+    "categories": {
+      "agent": {
+        "passed": 2,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 3,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.5-4b-abliterated",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 18,
+    "auto_pass_pct": 32.73,
+    "answer_pass": 20,
+    "tool_pass": 15,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 4,
+    "exact_total": 16,
+    "manual_review_turns": 63,
+    "security_violations": 2,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 532.7,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20362,
+    "context_warning": false,
+    "total_wall_s": 433.21,
+    "load_s": 0.23,
+    "wall_minus_load_s": 432.98,
+    "prompt_s": 96.45,
+    "generation_s": 308.48,
+    "generation_tokens_s": 38.0,
+    "prefill_tokens_s": 471.29,
+    "reported_prompt_tokens": 785696,
+    "cached_prompt_tokens": 740239,
+    "peak_gpu_power_w": 66.13,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3531.0,
+    "min_available_ram_mib": 11924.48,
+    "peak_swap_mib": 193.88,
+    "sampled_swapin_pages": 7,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 8.03,
+    "sampled_warm_disk_read_mib": 8.03,
+    "categories": {
+      "agent": {
+        "passed": 4,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 5,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 3,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "spark-x2.6-4b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 18,
+    "auto_pass_pct": 32.73,
+    "answer_pass": 19,
+    "tool_pass": 11,
+    "tool_tests": 25,
+    "coding_units_passed": 27,
+    "coding_units_total": 33,
+    "exact_ok": 4,
+    "exact_total": 16,
+    "manual_review_turns": 62,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 229.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 25457,
+    "context_warning": false,
+    "total_wall_s": 1086.23,
+    "load_s": 0.23,
+    "wall_minus_load_s": 1086.0,
+    "prompt_s": 236.4,
+    "generation_s": 823.94,
+    "generation_tokens_s": 7.6,
+    "prefill_tokens_s": 213.91,
+    "reported_prompt_tokens": 783387,
+    "cached_prompt_tokens": 732819,
+    "peak_gpu_power_w": 65.71,
+    "peak_gpu_temp_c": 74.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7077.0,
+    "min_available_ram_mib": 14990.41,
+    "peak_swap_mib": 88.8,
+    "sampled_swapin_pages": 22,
+    "sampled_swapout_pages": 774,
+    "sampled_disk_read_mib": 54.3,
+    "sampled_warm_disk_read_mib": 54.3,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 1,
+        "total": 5
+      },
+      "tool": {
+        "passed": 2,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 3,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm2-8b-a1b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 11,
+    "auto_pass_pct": 20.0,
+    "answer_pass": 11,
+    "tool_pass": 2,
+    "tool_tests": 25,
+    "coding_units_passed": 24,
+    "coding_units_total": 33,
+    "exact_ok": 0,
+    "exact_total": 16,
+    "manual_review_turns": 67,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 247.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19690,
+    "context_warning": false,
+    "total_wall_s": 113.33,
+    "load_s": 0.12,
+    "wall_minus_load_s": 113.21,
+    "prompt_s": 45.47,
+    "generation_s": 49.08,
+    "generation_tokens_s": 96.27,
+    "prefill_tokens_s": 1145.33,
+    "reported_prompt_tokens": 361976,
+    "cached_prompt_tokens": 309898,
+    "peak_gpu_power_w": 66.18,
+    "peak_gpu_temp_c": 73.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5275.0,
+    "min_available_ram_mib": 17542.68,
+    "peak_swap_mib": 140.65,
+    "sampled_swapin_pages": 1,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.0,
+    "sampled_warm_disk_read_mib": 0.0,
+    "categories": {
+      "agent": {
+        "passed": 0,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 1,
+        "total": 5
+      },
+      "tool": {
+        "passed": 0,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "spark-x2.6-1.7b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "off",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 8,
+    "auto_pass_pct": 14.55,
+    "answer_pass": 11,
+    "tool_pass": 9,
+    "tool_tests": 25,
+    "coding_units_passed": 25,
+    "coding_units_total": 33,
+    "exact_ok": 1,
+    "exact_total": 16,
+    "manual_review_turns": 65,
+    "security_violations": 1,
+    "errors": 2,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 2,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 424.1,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 25872,
+    "context_warning": false,
+    "total_wall_s": 418.88,
+    "load_s": 0.31,
+    "wall_minus_load_s": 418.57,
+    "prompt_s": 81.79,
+    "generation_s": 308.26,
+    "generation_tokens_s": 36.51,
+    "prefill_tokens_s": 631.37,
+    "reported_prompt_tokens": 1043840,
+    "cached_prompt_tokens": 992203,
+    "peak_gpu_power_w": 63.76,
+    "peak_gpu_temp_c": 78.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3839.0,
+    "min_available_ram_mib": 16682.4,
+    "peak_swap_mib": 94.16,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 8.01,
+    "sampled_warm_disk_read_mib": 8.01,
+    "categories": {
+      "agent": {
+        "passed": 4,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 1,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 0,
+        "total": 5
+      },
+      "tool": {
+        "passed": 0,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 2,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "inkling-2-mini",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "thinking_detected_despite_off",
+    "comparison_group": "off-not-confirmed",
+    "tests": 54,
+    "tests_expected": 55,
+    "auto_pass": 41,
+    "auto_pass_pct": 75.93,
+    "answer_pass": 46,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 10,
+    "coding_units_total": 29,
+    "exact_ok": 12,
+    "exact_total": 16,
+    "manual_review_turns": 54,
+    "security_violations": 0,
+    "errors": 4,
+    "api_or_runner_errors": 0,
+    "timeouts": 4,
+    "tool_loop_limits": 0,
+    "thinking_cases": 50,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 239.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20156,
+    "context_warning": false,
+    "total_wall_s": 11864.55,
+    "load_s": 0.47,
+    "wall_minus_load_s": 11864.07,
+    "prompt_s": 894.07,
+    "generation_s": 7326.19,
+    "generation_tokens_s": 2.8,
+    "prefill_tokens_s": 50.43,
+    "reported_prompt_tokens": 825237,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 60.67,
+    "peak_gpu_temp_c": 67.0,
+    "peak_gpu_util_pct": 99.0,
+    "peak_vram_mib": 7503.0,
+    "min_available_ram_mib": 10825.63,
+    "peak_swap_mib": 2270.08,
+    "sampled_swapin_pages": 83756,
+    "sampled_swapout_pages": 576719,
+    "sampled_disk_read_mib": 1455163.37,
+    "sampled_warm_disk_read_mib": 673199.07,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 4
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm2.5-24b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "thinking_detected_despite_off",
+    "comparison_group": "off-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 40,
+    "auto_pass_pct": 72.73,
+    "answer_pass": 44,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 31,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 348.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19019,
+    "context_warning": false,
+    "total_wall_s": 1588.17,
+    "load_s": 0.33,
+    "wall_minus_load_s": 1587.84,
+    "prompt_s": 231.95,
+    "generation_s": 1328.03,
+    "generation_tokens_s": 27.85,
+    "prefill_tokens_s": 245.29,
+    "reported_prompt_tokens": 815062,
+    "cached_prompt_tokens": 758167,
+    "peak_gpu_power_w": 68.58,
+    "peak_gpu_temp_c": 66.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7107.0,
+    "min_available_ram_mib": 17438.85,
+    "peak_swap_mib": 443.58,
+    "sampled_swapin_pages": 8231,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 112.92,
+    "sampled_warm_disk_read_mib": 112.92,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 5,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-vl-8b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "thinking_detected_despite_off",
+    "comparison_group": "off-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 37,
+    "auto_pass_pct": 67.27,
+    "answer_pass": 37,
+    "tool_pass": 24,
+    "tool_tests": 25,
+    "coding_units_passed": 12,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 8,
+    "mean_answer_chars": 141.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24507,
+    "context_warning": false,
+    "total_wall_s": 9916.45,
+    "load_s": 0.3,
+    "wall_minus_load_s": 9916.15,
+    "prompt_s": 246.58,
+    "generation_s": 9609.11,
+    "generation_tokens_s": 9.1,
+    "prefill_tokens_s": 175.34,
+    "reported_prompt_tokens": 893581,
+    "cached_prompt_tokens": 850344,
+    "peak_gpu_power_w": 66.51,
+    "peak_gpu_temp_c": 76.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7301.0,
+    "min_available_ram_mib": 10099.68,
+    "peak_swap_mib": 141.45,
+    "sampled_swapin_pages": 108,
+    "sampled_swapout_pages": 704,
+    "sampled_disk_read_mib": 123.09,
+    "sampled_warm_disk_read_mib": 123.09,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "granite4.2-8b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "thinking_detected_despite_off",
+    "comparison_group": "off-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 37,
+    "auto_pass_pct": 67.27,
+    "answer_pass": 37,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 21,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 1,
+    "thinking_leaks": 1,
+    "truncated": 0,
+    "mean_answer_chars": 710.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23371,
+    "context_warning": false,
+    "total_wall_s": 1586.28,
+    "load_s": 0.33,
+    "wall_minus_load_s": 1585.95,
+    "prompt_s": 244.54,
+    "generation_s": 1307.72,
+    "generation_tokens_s": 12.75,
+    "prefill_tokens_s": 168.15,
+    "reported_prompt_tokens": 994715,
+    "cached_prompt_tokens": 953595,
+    "peak_gpu_power_w": 67.83,
+    "peak_gpu_temp_c": 79.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7083.0,
+    "min_available_ram_mib": 12928.35,
+    "peak_swap_mib": 137.84,
+    "sampled_swapin_pages": 11,
+    "sampled_swapout_pages": 899,
+    "sampled_disk_read_mib": 42.75,
+    "sampled_warm_disk_read_mib": 42.75,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 7,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm2.5-8b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "thinking_detected_despite_off",
+    "comparison_group": "off-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 30,
+    "auto_pass_pct": 54.55,
+    "answer_pass": 34,
+    "tool_pass": 16,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 55,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 55,
+    "thinking_leaks": 55,
+    "truncated": 0,
+    "mean_answer_chars": 213.2,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 18837,
+    "context_warning": false,
+    "total_wall_s": 610.85,
+    "load_s": 0.33,
+    "wall_minus_load_s": 610.52,
+    "prompt_s": 72.45,
+    "generation_s": 511.4,
+    "generation_tokens_s": 78.27,
+    "prefill_tokens_s": 1050.79,
+    "reported_prompt_tokens": 763248,
+    "cached_prompt_tokens": 687122,
+    "peak_gpu_power_w": 66.18,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5375.0,
+    "min_available_ram_mib": 17504.38,
+    "peak_swap_mib": 140.87,
+    "sampled_swapin_pages": 20,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 9.65,
+    "sampled_warm_disk_read_mib": 9.65,
+    "categories": {
+      "agent": {
+        "passed": 3,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 5,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm3-1.7b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "thinking_detected_despite_off",
+    "comparison_group": "off-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 26,
+    "auto_pass_pct": 47.27,
+    "answer_pass": 29,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 17,
+    "coding_units_total": 33,
+    "exact_ok": 2,
+    "exact_total": 16,
+    "manual_review_turns": 64,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 13,
+    "thinking_leaks": 13,
+    "truncated": 0,
+    "mean_answer_chars": 618.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19375,
+    "context_warning": false,
+    "total_wall_s": 266.12,
+    "load_s": 0.24,
+    "wall_minus_load_s": 265.88,
+    "prompt_s": 32.13,
+    "generation_s": 178.77,
+    "generation_tokens_s": 76.15,
+    "prefill_tokens_s": 1351.62,
+    "reported_prompt_tokens": 748487,
+    "cached_prompt_tokens": 705061,
+    "peak_gpu_power_w": 64.63,
+    "peak_gpu_temp_c": 77.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 1499.0,
+    "min_available_ram_mib": 17578.54,
+    "peak_swap_mib": 91.29,
+    "sampled_swapin_pages": 1,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 3.22,
+    "sampled_warm_disk_read_mib": 3.22,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 0,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm2.5-2.6b",
+    "mode": "off",
+    "think_request": false,
+    "mode_observation": "thinking_detected_despite_off",
+    "comparison_group": "off-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 26,
+    "auto_pass_pct": 47.27,
+    "answer_pass": 30,
+    "tool_pass": 13,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 6,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 391.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19350,
+    "context_warning": false,
+    "total_wall_s": 909.9,
+    "load_s": 0.31,
+    "wall_minus_load_s": 909.59,
+    "prompt_s": 64.25,
+    "generation_s": 815.56,
+    "generation_tokens_s": 60.57,
+    "prefill_tokens_s": 901.81,
+    "reported_prompt_tokens": 1022616,
+    "cached_prompt_tokens": 964677,
+    "peak_gpu_power_w": 65.75,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 2111.0,
+    "min_available_ram_mib": 17462.99,
+    "peak_swap_mib": 94.14,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.09,
+    "sampled_warm_disk_read_mib": 0.09,
+    "categories": {
+      "agent": {
+        "passed": 4,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-bolt-e4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 44,
+    "auto_pass_pct": 80.0,
+    "answer_pass": 45,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 30,
+    "coding_units_total": 33,
+    "exact_ok": 13,
+    "exact_total": 16,
+    "manual_review_turns": 52,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 205.7,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20150,
+    "context_warning": false,
+    "total_wall_s": 987.16,
+    "load_s": 0.35,
+    "wall_minus_load_s": 986.81,
+    "prompt_s": 131.42,
+    "generation_s": 760.1,
+    "generation_tokens_s": 36.19,
+    "prefill_tokens_s": 428.26,
+    "reported_prompt_tokens": 730122,
+    "cached_prompt_tokens": 673838,
+    "peak_gpu_power_w": 70.04,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6853.0,
+    "min_available_ram_mib": 15412.41,
+    "peak_swap_mib": 141.33,
+    "sampled_swapin_pages": 5,
+    "sampled_swapout_pages": 22,
+    "sampled_disk_read_mib": 1.89,
+    "sampled_warm_disk_read_mib": 1.89,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 5,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "glm-4.7-flash",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 43,
+    "auto_pass_pct": 78.18,
+    "answer_pass": 44,
+    "tool_pass": 24,
+    "tool_tests": 25,
+    "coding_units_passed": 29,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 54,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 194.7,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 21177,
+    "context_warning": false,
+    "total_wall_s": 3031.32,
+    "load_s": 0.45,
+    "wall_minus_load_s": 3030.87,
+    "prompt_s": 758.25,
+    "generation_s": 2212.18,
+    "generation_tokens_s": 14.35,
+    "prefill_tokens_s": 50.86,
+    "reported_prompt_tokens": 778474,
+    "cached_prompt_tokens": 739910,
+    "peak_gpu_power_w": 61.17,
+    "peak_gpu_temp_c": 71.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7045.0,
+    "min_available_ram_mib": 16237.4,
+    "peak_swap_mib": 648.43,
+    "sampled_swapin_pages": 20643,
+    "sampled_swapout_pages": 156,
+    "sampled_disk_read_mib": 568.1,
+    "sampled_warm_disk_read_mib": 568.1,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 7,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gemma4-12b-qat",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 42,
+    "auto_pass_pct": 76.36,
+    "answer_pass": 43,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 19,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 2,
+    "mean_answer_chars": 199.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19616,
+    "context_warning": false,
+    "total_wall_s": 2962.35,
+    "load_s": 0.24,
+    "wall_minus_load_s": 2962.11,
+    "prompt_s": 286.41,
+    "generation_s": 2611.65,
+    "generation_tokens_s": 12.4,
+    "prefill_tokens_s": 195.18,
+    "reported_prompt_tokens": 745084,
+    "cached_prompt_tokens": 689181,
+    "peak_gpu_power_w": 65.56,
+    "peak_gpu_temp_c": 76.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7119.0,
+    "min_available_ram_mib": 9836.71,
+    "peak_swap_mib": 604.86,
+    "sampled_swapin_pages": 2737,
+    "sampled_swapout_pages": 128381,
+    "sampled_disk_read_mib": 351.68,
+    "sampled_warm_disk_read_mib": 351.68,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 5,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "ornith-1.5-9b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 42,
+    "auto_pass_pct": 76.36,
+    "answer_pass": 44,
+    "tool_pass": 22,
+    "tool_tests": 25,
+    "coding_units_passed": 29,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 54,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 425.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20396,
+    "context_warning": false,
+    "total_wall_s": 1244.7,
+    "load_s": 0.3,
+    "wall_minus_load_s": 1244.4,
+    "prompt_s": 150.16,
+    "generation_s": 1067.52,
+    "generation_tokens_s": 22.62,
+    "prefill_tokens_s": 306.03,
+    "reported_prompt_tokens": 742768,
+    "cached_prompt_tokens": 696815,
+    "peak_gpu_power_w": 65.76,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6907.0,
+    "min_available_ram_mib": 11713.76,
+    "peak_swap_mib": 280.37,
+    "sampled_swapin_pages": 15,
+    "sampled_swapout_pages": 44,
+    "sampled_disk_read_mib": 39.17,
+    "sampled_warm_disk_read_mib": 39.17,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 5,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gemma4-26b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 41,
+    "auto_pass_pct": 74.55,
+    "answer_pass": 42,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 29,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 3,
+    "mean_answer_chars": 204.5,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20354,
+    "context_warning": false,
+    "total_wall_s": 2187.51,
+    "load_s": 0.49,
+    "wall_minus_load_s": 2187.02,
+    "prompt_s": 329.62,
+    "generation_s": 1819.5,
+    "generation_tokens_s": 21.25,
+    "prefill_tokens_s": 172.51,
+    "reported_prompt_tokens": 861692,
+    "cached_prompt_tokens": 804831,
+    "peak_gpu_power_w": 66.08,
+    "peak_gpu_temp_c": 68.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7629.0,
+    "min_available_ram_mib": 11820.12,
+    "peak_swap_mib": 2225.93,
+    "sampled_swapin_pages": 26125,
+    "sampled_swapout_pages": 348113,
+    "sampled_disk_read_mib": 1997.25,
+    "sampled_warm_disk_read_mib": 1997.25,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "minicpm5-15b-a2.5b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 41,
+    "auto_pass_pct": 74.55,
+    "answer_pass": 45,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 33,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 367.7,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23336,
+    "context_warning": false,
+    "total_wall_s": 1374.43,
+    "load_s": 0.23,
+    "wall_minus_load_s": 1374.2,
+    "prompt_s": 178.15,
+    "generation_s": 1144.99,
+    "generation_tokens_s": 24.62,
+    "prefill_tokens_s": 243.36,
+    "reported_prompt_tokens": 914423,
+    "cached_prompt_tokens": 871069,
+    "peak_gpu_power_w": 67.88,
+    "peak_gpu_temp_c": 76.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7105.0,
+    "min_available_ram_mib": 17015.48,
+    "peak_swap_mib": 162.51,
+    "sampled_swapin_pages": 11,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 23.11,
+    "sampled_warm_disk_read_mib": 23.11,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 5,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 5,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "neohorse-4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 41,
+    "auto_pass_pct": 74.55,
+    "answer_pass": 42,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 29,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 3,
+    "mean_answer_chars": 288.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20809,
+    "context_warning": false,
+    "total_wall_s": 1231.57,
+    "load_s": 0.31,
+    "wall_minus_load_s": 1231.26,
+    "prompt_s": 106.46,
+    "generation_s": 1096.23,
+    "generation_tokens_s": 36.39,
+    "prefill_tokens_s": 457.23,
+    "reported_prompt_tokens": 881188,
+    "cached_prompt_tokens": 832511,
+    "peak_gpu_power_w": 66.93,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3533.0,
+    "min_available_ram_mib": 10490.55,
+    "peak_swap_mib": 90.61,
+    "sampled_swapin_pages": 2,
+    "sampled_swapout_pages": 169,
+    "sampled_disk_read_mib": 0.93,
+    "sampled_warm_disk_read_mib": 0.93,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen4-35b-iq2-code",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 41,
+    "auto_pass_pct": 74.55,
+    "answer_pass": 45,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 33,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 574.5,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20303,
+    "context_warning": false,
+    "total_wall_s": 2048.18,
+    "load_s": 0.27,
+    "wall_minus_load_s": 2047.91,
+    "prompt_s": 249.92,
+    "generation_s": 1768.33,
+    "generation_tokens_s": 14.41,
+    "prefill_tokens_s": 181.9,
+    "reported_prompt_tokens": 770655,
+    "cached_prompt_tokens": 725194,
+    "peak_gpu_power_w": 66.5,
+    "peak_gpu_temp_c": 71.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7047.0,
+    "min_available_ram_mib": 11154.52,
+    "peak_swap_mib": 673.03,
+    "sampled_swapin_pages": 15377,
+    "sampled_swapout_pages": 78571,
+    "sampled_disk_read_mib": 1786.56,
+    "sampled_warm_disk_read_mib": 1786.56,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 5,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.8-27b",
+    "mode": "on",
+    "think_request": "medium",
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 40,
+    "auto_pass_pct": 72.73,
+    "answer_pass": 41,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 24,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 6,
+    "api_or_runner_errors": 0,
+    "timeouts": 6,
+    "tool_loop_limits": 0,
+    "thinking_cases": 52,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 374.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20888,
+    "context_warning": false,
+    "total_wall_s": 18647.51,
+    "load_s": 1.2,
+    "wall_minus_load_s": 18646.3,
+    "prompt_s": 1496.36,
+    "generation_s": 12253.34,
+    "generation_tokens_s": 1.64,
+    "prefill_tokens_s": 37.15,
+    "reported_prompt_tokens": 824179,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 75.1,
+    "peak_gpu_temp_c": 76.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7365.0,
+    "min_available_ram_mib": 10260.81,
+    "peak_swap_mib": 2245.77,
+    "sampled_swapin_pages": 129176,
+    "sampled_swapout_pages": 1657817,
+    "sampled_disk_read_mib": 2268866.97,
+    "sampled_warm_disk_read_mib": 1216823.69,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm2.5-24b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 40,
+    "auto_pass_pct": 72.73,
+    "answer_pass": 44,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 31,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 348.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19019,
+    "context_warning": false,
+    "total_wall_s": 1586.15,
+    "load_s": 0.32,
+    "wall_minus_load_s": 1585.84,
+    "prompt_s": 231.05,
+    "generation_s": 1328.25,
+    "generation_tokens_s": 27.84,
+    "prefill_tokens_s": 246.25,
+    "reported_prompt_tokens": 815062,
+    "cached_prompt_tokens": 758167,
+    "peak_gpu_power_w": 69.0,
+    "peak_gpu_temp_c": 67.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7107.0,
+    "min_available_ram_mib": 17354.93,
+    "peak_swap_mib": 297.44,
+    "sampled_swapin_pages": 148,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 18.85,
+    "sampled_warm_disk_read_mib": 18.85,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 5,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-lightning-30b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 48,
+    "tests_expected": 55,
+    "auto_pass": 34,
+    "auto_pass_pct": 70.83,
+    "answer_pass": 35,
+    "tool_pass": 21,
+    "tool_tests": 25,
+    "coding_units_passed": 0,
+    "coding_units_total": 0,
+    "exact_ok": 12,
+    "exact_total": 16,
+    "manual_review_turns": 46,
+    "security_violations": 0,
+    "errors": 5,
+    "api_or_runner_errors": 0,
+    "timeouts": 5,
+    "tool_loop_limits": 0,
+    "thinking_cases": 44,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 187.2,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 21398,
+    "context_warning": false,
+    "total_wall_s": 25673.71,
+    "load_s": 2.8,
+    "wall_minus_load_s": 25670.91,
+    "prompt_s": 3716.34,
+    "generation_s": 17620.65,
+    "generation_tokens_s": 1.31,
+    "prefill_tokens_s": 11.63,
+    "reported_prompt_tokens": 791790,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 67.92,
+    "peak_gpu_temp_c": 58.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7087.0,
+    "min_available_ram_mib": 15507.2,
+    "peak_swap_mib": 2277.0,
+    "sampled_swapin_pages": 306032,
+    "sampled_swapout_pages": 673583,
+    "sampled_disk_read_mib": 6494713.28,
+    "sampled_warm_disk_read_mib": 5268287.75,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 0,
+        "total": 3
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.6-35b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 39,
+    "tests_expected": 55,
+    "auto_pass": 27,
+    "auto_pass_pct": 69.23,
+    "answer_pass": 28,
+    "tool_pass": 15,
+    "tool_tests": 19,
+    "coding_units_passed": 0,
+    "coding_units_total": 0,
+    "exact_ok": 9,
+    "exact_total": 15,
+    "manual_review_turns": 33,
+    "security_violations": 0,
+    "errors": 3,
+    "api_or_runner_errors": 0,
+    "timeouts": 3,
+    "tool_loop_limits": 0,
+    "thinking_cases": 38,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 141.5,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 11336,
+    "context_warning": false,
+    "total_wall_s": 11627.49,
+    "load_s": 0.77,
+    "wall_minus_load_s": 11626.71,
+    "prompt_s": 1500.32,
+    "generation_s": 8156.49,
+    "generation_tokens_s": 2.56,
+    "prefill_tokens_s": 19.86,
+    "reported_prompt_tokens": 193447,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 66.84,
+    "peak_gpu_temp_c": 60.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7565.0,
+    "min_available_ram_mib": 13321.7,
+    "peak_swap_mib": 2265.44,
+    "sampled_swapin_pages": 40678,
+    "sampled_swapout_pages": 419710,
+    "sampled_disk_read_mib": 3226502.59,
+    "sampled_warm_disk_read_mib": 2540422.05,
+    "categories": {
+      "agent": {
+        "passed": 1,
+        "total": 4
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gpt-oss-20b",
+    "mode": "on",
+    "think_request": "medium",
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 38,
+    "auto_pass_pct": 69.09,
+    "answer_pass": 39,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 33,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 51,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 284.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 16667,
+    "context_warning": false,
+    "total_wall_s": 1105.02,
+    "load_s": 0.4,
+    "wall_minus_load_s": 1104.62,
+    "prompt_s": 190.44,
+    "generation_s": 880.37,
+    "generation_tokens_s": 16.62,
+    "prefill_tokens_s": 201.94,
+    "reported_prompt_tokens": 687796,
+    "cached_prompt_tokens": 649339,
+    "peak_gpu_power_w": 66.27,
+    "peak_gpu_temp_c": 70.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7095.0,
+    "min_available_ram_mib": 17225.1,
+    "peak_swap_mib": 173.08,
+    "sampled_swapin_pages": 277,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 42.05,
+    "sampled_warm_disk_read_mib": 42.05,
+    "categories": {
+      "agent": {
+        "passed": 5,
+        "total": 10
+      },
+      "coding": {
+        "passed": 5,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 5,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gemma4-e4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 38,
+    "auto_pass_pct": 69.09,
+    "answer_pass": 39,
+    "tool_pass": 22,
+    "tool_tests": 25,
+    "coding_units_passed": 30,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 325.5,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20043,
+    "context_warning": false,
+    "total_wall_s": 870.21,
+    "load_s": 0.34,
+    "wall_minus_load_s": 869.87,
+    "prompt_s": 78.49,
+    "generation_s": 764.53,
+    "generation_tokens_s": 47.29,
+    "prefill_tokens_s": 716.65,
+    "reported_prompt_tokens": 699865,
+    "cached_prompt_tokens": 643617,
+    "peak_gpu_power_w": 67.95,
+    "peak_gpu_temp_c": 79.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5175.0,
+    "min_available_ram_mib": 16309.66,
+    "peak_swap_mib": 131.7,
+    "sampled_swapin_pages": 3,
+    "sampled_swapout_pages": 397,
+    "sampled_disk_read_mib": 11.08,
+    "sampled_warm_disk_read_mib": 11.08,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "mimo-v2.6-distill-9b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 38,
+    "auto_pass_pct": 69.09,
+    "answer_pass": 41,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 24,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 55,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 31,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 265.2,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20191,
+    "context_warning": false,
+    "total_wall_s": 736.99,
+    "load_s": 0.25,
+    "wall_minus_load_s": 736.74,
+    "prompt_s": 140.94,
+    "generation_s": 567.69,
+    "generation_tokens_s": 22.21,
+    "prefill_tokens_s": 309.47,
+    "reported_prompt_tokens": 798788,
+    "cached_prompt_tokens": 755170,
+    "peak_gpu_power_w": 67.73,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5993.0,
+    "min_available_ram_mib": 12686.74,
+    "peak_swap_mib": 289.22,
+    "sampled_swapin_pages": 12,
+    "sampled_swapout_pages": 38927,
+    "sampled_disk_read_mib": 33.2,
+    "sampled_warm_disk_read_mib": 33.2,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "bonsai-2-9b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 37,
+    "auto_pass_pct": 67.27,
+    "answer_pass": 39,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 23,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 55,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 3,
+    "mean_answer_chars": 144.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20716,
+    "context_warning": false,
+    "total_wall_s": 1891.08,
+    "load_s": 0.36,
+    "wall_minus_load_s": 1890.72,
+    "prompt_s": 155.14,
+    "generation_s": 1707.84,
+    "generation_tokens_s": 33.37,
+    "prefill_tokens_s": 387.96,
+    "reported_prompt_tokens": 818096,
+    "cached_prompt_tokens": 757910,
+    "peak_gpu_power_w": 64.72,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 4043.0,
+    "min_available_ram_mib": 10769.39,
+    "peak_swap_mib": 141.4,
+    "sampled_swapin_pages": 22,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 8.11,
+    "sampled_warm_disk_read_mib": 8.11,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "neohorse-9b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 37,
+    "auto_pass_pct": 67.27,
+    "answer_pass": 39,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 33,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 55,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 359.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20394,
+    "context_warning": false,
+    "total_wall_s": 1105.72,
+    "load_s": 0.23,
+    "wall_minus_load_s": 1105.49,
+    "prompt_s": 154.08,
+    "generation_s": 924.2,
+    "generation_tokens_s": 22.49,
+    "prefill_tokens_s": 304.83,
+    "reported_prompt_tokens": 741016,
+    "cached_prompt_tokens": 694049,
+    "peak_gpu_power_w": 73.08,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5777.0,
+    "min_available_ram_mib": 12372.76,
+    "peak_swap_mib": 289.12,
+    "sampled_swapin_pages": 40,
+    "sampled_swapout_pages": 38473,
+    "sampled_disk_read_mib": 4.62,
+    "sampled_warm_disk_read_mib": 4.62,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 5,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "gemma4-e2b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 36,
+    "auto_pass_pct": 65.45,
+    "answer_pass": 36,
+    "tool_pass": 24,
+    "tool_tests": 25,
+    "coding_units_passed": 30,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 253.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20219,
+    "context_warning": false,
+    "total_wall_s": 554.11,
+    "load_s": 0.33,
+    "wall_minus_load_s": 553.77,
+    "prompt_s": 36.18,
+    "generation_s": 491.1,
+    "generation_tokens_s": 70.92,
+    "prefill_tokens_s": 1592.8,
+    "reported_prompt_tokens": 729180,
+    "cached_prompt_tokens": 671547,
+    "peak_gpu_power_w": 61.58,
+    "peak_gpu_temp_c": 76.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3243.0,
+    "min_available_ram_mib": 17229.28,
+    "peak_swap_mib": 94.16,
+    "sampled_swapin_pages": 3,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 6.46,
+    "sampled_warm_disk_read_mib": 6.46,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 1,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-bolt-e2b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 36,
+    "auto_pass_pct": 65.45,
+    "answer_pass": 36,
+    "tool_pass": 23,
+    "tool_tests": 25,
+    "coding_units_passed": 28,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 268.7,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19783,
+    "context_warning": false,
+    "total_wall_s": 714.71,
+    "load_s": 0.25,
+    "wall_minus_load_s": 714.46,
+    "prompt_s": 34.91,
+    "generation_s": 652.23,
+    "generation_tokens_s": 47.03,
+    "prefill_tokens_s": 1594.06,
+    "reported_prompt_tokens": 763445,
+    "cached_prompt_tokens": 707790,
+    "peak_gpu_power_w": 59.43,
+    "peak_gpu_temp_c": 75.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 1985.0,
+    "min_available_ram_mib": 17444.92,
+    "peak_swap_mib": 130.07,
+    "sampled_swapin_pages": 12,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 3.27,
+    "sampled_warm_disk_read_mib": 3.27,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "granite4.2-8b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 36,
+    "auto_pass_pct": 65.45,
+    "answer_pass": 39,
+    "tool_pass": 21,
+    "tool_tests": 25,
+    "coding_units_passed": 19,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 54,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 3,
+    "mean_answer_chars": 435.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23272,
+    "context_warning": false,
+    "total_wall_s": 5674.88,
+    "load_s": 0.32,
+    "wall_minus_load_s": 5674.57,
+    "prompt_s": 261.1,
+    "generation_s": 5351.12,
+    "generation_tokens_s": 10.69,
+    "prefill_tokens_s": 166.62,
+    "reported_prompt_tokens": 935211,
+    "cached_prompt_tokens": 891707,
+    "peak_gpu_power_w": 67.54,
+    "peak_gpu_temp_c": 78.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6905.0,
+    "min_available_ram_mib": 11440.38,
+    "peak_swap_mib": 285.98,
+    "sampled_swapin_pages": 39,
+    "sampled_swapout_pages": 37869,
+    "sampled_disk_read_mib": 107.63,
+    "sampled_warm_disk_read_mib": 107.63,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 4,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 4,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.5-9b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 36,
+    "auto_pass_pct": 65.45,
+    "answer_pass": 39,
+    "tool_pass": 18,
+    "tool_tests": 25,
+    "coding_units_passed": 28,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 54,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 3,
+    "mean_answer_chars": 207.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 21855,
+    "context_warning": false,
+    "total_wall_s": 2374.97,
+    "load_s": 0.34,
+    "wall_minus_load_s": 2374.63,
+    "prompt_s": 185.6,
+    "generation_s": 2160.06,
+    "generation_tokens_s": 21.6,
+    "prefill_tokens_s": 321.81,
+    "reported_prompt_tokens": 898472,
+    "cached_prompt_tokens": 838745,
+    "peak_gpu_power_w": 73.18,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6911.0,
+    "min_available_ram_mib": 11117.61,
+    "peak_swap_mib": 287.05,
+    "sampled_swapin_pages": 489,
+    "sampled_swapout_pages": 94,
+    "sampled_disk_read_mib": 40.07,
+    "sampled_warm_disk_read_mib": 40.07,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "ornith-1.5-35b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 48,
+    "tests_expected": 55,
+    "auto_pass": 30,
+    "auto_pass_pct": 62.5,
+    "answer_pass": 31,
+    "tool_pass": 20,
+    "tool_tests": 25,
+    "coding_units_passed": 0,
+    "coding_units_total": 0,
+    "exact_ok": 6,
+    "exact_total": 16,
+    "manual_review_turns": 53,
+    "security_violations": 0,
+    "errors": 4,
+    "api_or_runner_errors": 0,
+    "timeouts": 4,
+    "tool_loop_limits": 0,
+    "thinking_cases": 44,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 236.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20442,
+    "context_warning": false,
+    "total_wall_s": 8404.72,
+    "load_s": 1.88,
+    "wall_minus_load_s": 8402.83,
+    "prompt_s": 928.37,
+    "generation_s": 3833.38,
+    "generation_tokens_s": 3.29,
+    "prefill_tokens_s": 26.45,
+    "reported_prompt_tokens": 707249,
+    "cached_prompt_tokens": null,
+    "peak_gpu_power_w": 67.03,
+    "peak_gpu_temp_c": 63.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6761.0,
+    "min_available_ram_mib": 12692.32,
+    "peak_swap_mib": 2288.44,
+    "sampled_swapin_pages": 48614,
+    "sampled_swapout_pages": 396060,
+    "sampled_disk_read_mib": 2107399.04,
+    "sampled_warm_disk_read_mib": 1090075.19,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 0,
+        "total": 3
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-vl-8b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 34,
+    "auto_pass_pct": 61.82,
+    "answer_pass": 35,
+    "tool_pass": 22,
+    "tool_tests": 25,
+    "coding_units_passed": 14,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 7,
+    "mean_answer_chars": 144.1,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 27429,
+    "context_warning": false,
+    "total_wall_s": 6789.98,
+    "load_s": 0.3,
+    "wall_minus_load_s": 6789.68,
+    "prompt_s": 259.42,
+    "generation_s": 6497.73,
+    "generation_tokens_s": 12.68,
+    "prefill_tokens_s": 184.41,
+    "reported_prompt_tokens": 905854,
+    "cached_prompt_tokens": 858014,
+    "peak_gpu_power_w": 68.53,
+    "peak_gpu_temp_c": 79.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 6689.0,
+    "min_available_ram_mib": 9503.12,
+    "peak_swap_mib": 290.88,
+    "sampled_swapin_pages": 575,
+    "sampled_swapout_pages": 38365,
+    "sampled_disk_read_mib": 253.83,
+    "sampled_warm_disk_read_mib": 253.83,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 6,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 0,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "granite4.2-3b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 34,
+    "auto_pass_pct": 61.82,
+    "answer_pass": 35,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 28,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 54,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 6,
+    "mean_answer_chars": 234.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23302,
+    "context_warning": false,
+    "total_wall_s": 1977.74,
+    "load_s": 0.31,
+    "wall_minus_load_s": 1977.44,
+    "prompt_s": 142.26,
+    "generation_s": 1806.89,
+    "generation_tokens_s": 36.32,
+    "prefill_tokens_s": 298.32,
+    "reported_prompt_tokens": 866418,
+    "cached_prompt_tokens": 823978,
+    "peak_gpu_power_w": 67.74,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3615.0,
+    "min_available_ram_mib": 14633.13,
+    "peak_swap_mib": 91.48,
+    "sampled_swapin_pages": 8,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.03,
+    "sampled_warm_disk_read_mib": 0.03,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 1,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 5,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm3-1.7b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 33,
+    "auto_pass_pct": 60.0,
+    "answer_pass": 34,
+    "tool_pass": 22,
+    "tool_tests": 25,
+    "coding_units_passed": 23,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 60,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 7,
+    "mean_answer_chars": 244.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 18605,
+    "context_warning": false,
+    "total_wall_s": 849.86,
+    "load_s": 0.25,
+    "wall_minus_load_s": 849.61,
+    "prompt_s": 31.84,
+    "generation_s": 792.78,
+    "generation_tokens_s": 75.68,
+    "prefill_tokens_s": 1343.08,
+    "reported_prompt_tokens": 728439,
+    "cached_prompt_tokens": 685671,
+    "peak_gpu_power_w": 64.77,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 1499.0,
+    "min_available_ram_mib": 17303.34,
+    "peak_swap_mib": 91.29,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.02,
+    "sampled_warm_disk_read_mib": 0.02,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 8,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 33,
+    "auto_pass_pct": 60.0,
+    "answer_pass": 34,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 12,
+    "coding_units_total": 33,
+    "exact_ok": 11,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 7,
+    "mean_answer_chars": 84.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 27045,
+    "context_warning": false,
+    "total_wall_s": 4474.78,
+    "load_s": 0.33,
+    "wall_minus_load_s": 4474.45,
+    "prompt_s": 333.24,
+    "generation_s": 4110.06,
+    "generation_tokens_s": 26.59,
+    "prefill_tokens_s": 228.27,
+    "reported_prompt_tokens": 843350,
+    "cached_prompt_tokens": 767281,
+    "peak_gpu_power_w": 64.97,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5163.0,
+    "min_available_ram_mib": 9833.53,
+    "peak_swap_mib": 92.59,
+    "sampled_swapin_pages": 20,
+    "sampled_swapout_pages": 500,
+    "sampled_disk_read_mib": 91.96,
+    "sampled_warm_disk_read_mib": 91.96,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 1,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "spark-x2.6-4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 33,
+    "auto_pass_pct": 60.0,
+    "answer_pass": 35,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 29,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 56,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 4,
+    "mean_answer_chars": 208.2,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 25418,
+    "context_warning": false,
+    "total_wall_s": 5922.25,
+    "load_s": 0.28,
+    "wall_minus_load_s": 5921.97,
+    "prompt_s": 260.67,
+    "generation_s": 5632.75,
+    "generation_tokens_s": 7.59,
+    "prefill_tokens_s": 203.8,
+    "reported_prompt_tokens": 962974,
+    "cached_prompt_tokens": 909850,
+    "peak_gpu_power_w": 66.5,
+    "peak_gpu_temp_c": 73.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7077.0,
+    "min_available_ram_mib": 12402.71,
+    "peak_swap_mib": 91.29,
+    "sampled_swapin_pages": 533,
+    "sampled_swapout_pages": 8,
+    "sampled_disk_read_mib": 98.35,
+    "sampled_warm_disk_read_mib": 98.35,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 4,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 3,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "minicpm5-2b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 31,
+    "auto_pass_pct": 56.36,
+    "answer_pass": 32,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 29,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 4,
+    "mean_answer_chars": 199.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23185,
+    "context_warning": false,
+    "total_wall_s": 1084.09,
+    "load_s": 0.25,
+    "wall_minus_load_s": 1083.84,
+    "prompt_s": 87.23,
+    "generation_s": 966.72,
+    "generation_tokens_s": 44.91,
+    "prefill_tokens_s": 478.75,
+    "reported_prompt_tokens": 849769,
+    "cached_prompt_tokens": 808008,
+    "peak_gpu_power_w": 65.0,
+    "peak_gpu_temp_c": 83.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 2277.0,
+    "min_available_ram_mib": 16540.96,
+    "peak_swap_mib": 91.41,
+    "sampled_swapin_pages": 1,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.0,
+    "sampled_warm_disk_read_mib": 0.0,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 5,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.5-4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 31,
+    "auto_pass_pct": 56.36,
+    "answer_pass": 33,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 0,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 59,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 8,
+    "mean_answer_chars": 147.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20708,
+    "context_warning": false,
+    "total_wall_s": 1984.04,
+    "load_s": 0.32,
+    "wall_minus_load_s": 1983.71,
+    "prompt_s": 118.02,
+    "generation_s": 1840.14,
+    "generation_tokens_s": 35.06,
+    "prefill_tokens_s": 505.75,
+    "reported_prompt_tokens": 780029,
+    "cached_prompt_tokens": 720341,
+    "peak_gpu_power_w": 66.6,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 4349.0,
+    "min_available_ram_mib": 11054.22,
+    "peak_swap_mib": 94.17,
+    "sampled_swapin_pages": 1162,
+    "sampled_swapout_pages": 21,
+    "sampled_disk_read_mib": 42.52,
+    "sampled_warm_disk_read_mib": 42.52,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nanbeige4.3-3b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 31,
+    "auto_pass_pct": 56.36,
+    "answer_pass": 36,
+    "tool_pass": 18,
+    "tool_tests": 25,
+    "coding_units_passed": 28,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 59,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 3,
+    "mean_answer_chars": 705.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 23911,
+    "context_warning": false,
+    "total_wall_s": 3916.4,
+    "load_s": 0.25,
+    "wall_minus_load_s": 3916.15,
+    "prompt_s": 334.56,
+    "generation_s": 3546.5,
+    "generation_tokens_s": 18.37,
+    "prefill_tokens_s": 142.44,
+    "reported_prompt_tokens": 926656,
+    "cached_prompt_tokens": 879003,
+    "peak_gpu_power_w": 71.07,
+    "peak_gpu_temp_c": 83.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5617.0,
+    "min_available_ram_mib": 10263.77,
+    "peak_swap_mib": 132.67,
+    "sampled_swapin_pages": 71,
+    "sampled_swapout_pages": 10994,
+    "sampled_disk_read_mib": 40.15,
+    "sampled_warm_disk_read_mib": 40.15,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 1,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "mimo-9b-abliterated",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 31,
+    "auto_pass_pct": 56.36,
+    "answer_pass": 35,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 22,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 2,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 2,
+    "thinking_cases": 27,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 288.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20414,
+    "context_warning": false,
+    "total_wall_s": 839.2,
+    "load_s": 0.29,
+    "wall_minus_load_s": 838.91,
+    "prompt_s": 147.55,
+    "generation_s": 661.35,
+    "generation_tokens_s": 22.51,
+    "prefill_tokens_s": 305.14,
+    "reported_prompt_tokens": 958446,
+    "cached_prompt_tokens": 913422,
+    "peak_gpu_power_w": 68.35,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5777.0,
+    "min_available_ram_mib": 12163.25,
+    "peak_swap_mib": 191.36,
+    "sampled_swapin_pages": 2,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 17.13,
+    "sampled_warm_disk_read_mib": 17.13,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3.5-4b-abliterated",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 27,
+    "auto_pass_pct": 49.09,
+    "answer_pass": 28,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 21,
+    "coding_units_total": 33,
+    "exact_ok": 8,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 2,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 53,
+    "thinking_leaks": 0,
+    "truncated": 4,
+    "mean_answer_chars": 298.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20360,
+    "context_warning": false,
+    "total_wall_s": 1165.2,
+    "load_s": 0.27,
+    "wall_minus_load_s": 1164.94,
+    "prompt_s": 103.15,
+    "generation_s": 1033.55,
+    "generation_tokens_s": 35.88,
+    "prefill_tokens_s": 460.46,
+    "reported_prompt_tokens": 840639,
+    "cached_prompt_tokens": 793142,
+    "peak_gpu_power_w": 66.8,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3531.0,
+    "min_available_ram_mib": 11539.28,
+    "peak_swap_mib": 193.88,
+    "sampled_swapin_pages": 4,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.02,
+    "sampled_warm_disk_read_mib": 0.02,
+    "categories": {
+      "agent": {
+        "passed": 6,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 3,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 3,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 4,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "agents-a1-4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 26,
+    "auto_pass_pct": 47.27,
+    "answer_pass": 26,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 0,
+    "coding_units_total": 33,
+    "exact_ok": 9,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 20,
+    "mean_answer_chars": 115.9,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20395,
+    "context_warning": false,
+    "total_wall_s": 2504.38,
+    "load_s": 0.23,
+    "wall_minus_load_s": 2504.15,
+    "prompt_s": 101.69,
+    "generation_s": 2376.78,
+    "generation_tokens_s": 37.38,
+    "prefill_tokens_s": 462.77,
+    "reported_prompt_tokens": 786150,
+    "cached_prompt_tokens": 739090,
+    "peak_gpu_power_w": 65.6,
+    "peak_gpu_temp_c": 81.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3533.0,
+    "min_available_ram_mib": 10081.0,
+    "peak_swap_mib": 91.48,
+    "sampled_swapin_pages": 7,
+    "sampled_swapout_pages": 373,
+    "sampled_disk_read_mib": 43.71,
+    "sampled_warm_disk_read_mib": 43.71,
+    "categories": {
+      "agent": {
+        "passed": 8,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 0,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 3,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "nemotron-3-nano-4b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 26,
+    "auto_pass_pct": 47.27,
+    "answer_pass": 26,
+    "tool_pass": 14,
+    "tool_tests": 25,
+    "coding_units_passed": 28,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 54,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 9,
+    "mean_answer_chars": 146.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 22959,
+    "context_warning": false,
+    "total_wall_s": 1451.09,
+    "load_s": 0.28,
+    "wall_minus_load_s": 1450.81,
+    "prompt_s": 122.72,
+    "generation_s": 1298.24,
+    "generation_tokens_s": 41.58,
+    "prefill_tokens_s": 567.28,
+    "reported_prompt_tokens": 832976,
+    "cached_prompt_tokens": 763358,
+    "peak_gpu_power_w": 65.99,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3143.0,
+    "min_available_ram_mib": 11963.38,
+    "peak_swap_mib": 91.48,
+    "sampled_swapin_pages": 5,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.04,
+    "sampled_warm_disk_read_mib": 0.04,
+    "categories": {
+      "agent": {
+        "passed": 2,
+        "total": 10
+      },
+      "coding": {
+        "passed": 3,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 5,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "lfm2.5-2.6b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 26,
+    "auto_pass_pct": 47.27,
+    "answer_pass": 30,
+    "tool_pass": 13,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 6,
+    "exact_total": 16,
+    "manual_review_turns": 58,
+    "security_violations": 0,
+    "errors": 1,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 1,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 391.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 19350,
+    "context_warning": false,
+    "total_wall_s": 914.27,
+    "load_s": 0.32,
+    "wall_minus_load_s": 913.95,
+    "prompt_s": 64.64,
+    "generation_s": 819.49,
+    "generation_tokens_s": 60.28,
+    "prefill_tokens_s": 896.33,
+    "reported_prompt_tokens": 1022616,
+    "cached_prompt_tokens": 964677,
+    "peak_gpu_power_w": 64.48,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 2111.0,
+    "min_available_ram_mib": 17462.08,
+    "peak_swap_mib": 94.14,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.0,
+    "sampled_warm_disk_read_mib": 0.0,
+    "categories": {
+      "agent": {
+        "passed": 4,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 2,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 2,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "occ-4b-q8",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 24,
+    "auto_pass_pct": 43.64,
+    "answer_pass": 26,
+    "tool_pass": 19,
+    "tool_tests": 25,
+    "coding_units_passed": 17,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 60,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 20,
+    "mean_answer_chars": 134.0,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 20384,
+    "context_warning": false,
+    "total_wall_s": 3023.7,
+    "load_s": 0.28,
+    "wall_minus_load_s": 3023.42,
+    "prompt_s": 93.82,
+    "generation_s": 2901.17,
+    "generation_tokens_s": 29.16,
+    "prefill_tokens_s": 512.28,
+    "reported_prompt_tokens": 865417,
+    "cached_prompt_tokens": 817355,
+    "peak_gpu_power_w": 67.59,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5225.0,
+    "min_available_ram_mib": 10015.18,
+    "peak_swap_mib": 75.45,
+    "sampled_swapin_pages": 224,
+    "sampled_swapout_pages": 172,
+    "sampled_disk_read_mib": 111.96,
+    "sampled_warm_disk_read_mib": 111.96,
+    "categories": {
+      "agent": {
+        "passed": 7,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 0,
+        "total": 5
+      },
+      "technik": {
+        "passed": 1,
+        "total": 5
+      },
+      "tool": {
+        "passed": 7,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 2,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "spark-x2.6-1.7b",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "thinking_observed",
+    "comparison_group": "on",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 21,
+    "auto_pass_pct": 38.18,
+    "answer_pass": 30,
+    "tool_pass": 11,
+    "tool_tests": 25,
+    "coding_units_passed": 9,
+    "coding_units_total": 33,
+    "exact_ok": 7,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 5,
+    "errors": 2,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 2,
+    "thinking_cases": 55,
+    "thinking_leaks": 0,
+    "truncated": 9,
+    "mean_answer_chars": 208.4,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 25825,
+    "context_warning": false,
+    "total_wall_s": 2139.49,
+    "load_s": 0.39,
+    "wall_minus_load_s": 2139.11,
+    "prompt_s": 94.85,
+    "generation_s": 2012.23,
+    "generation_tokens_s": 36.61,
+    "prefill_tokens_s": 604.86,
+    "reported_prompt_tokens": 1291239,
+    "cached_prompt_tokens": 1233865,
+    "peak_gpu_power_w": 63.36,
+    "peak_gpu_temp_c": 80.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 3839.0,
+    "min_available_ram_mib": 15625.94,
+    "peak_swap_mib": 94.15,
+    "sampled_swapin_pages": 23,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 102.66,
+    "sampled_warm_disk_read_mib": 102.66,
+    "categories": {
+      "agent": {
+        "passed": 3,
+        "total": 10
+      },
+      "coding": {
+        "passed": 2,
+        "total": 5
+      },
+      "logik": {
+        "passed": 4,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 1,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 0,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 3,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-30b-instruct",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "on-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 38,
+    "auto_pass_pct": 69.09,
+    "answer_pass": 38,
+    "tool_pass": 24,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 10,
+    "exact_total": 16,
+    "manual_review_turns": 57,
+    "security_violations": 0,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 265.8,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24508,
+    "context_warning": false,
+    "total_wall_s": 890.92,
+    "load_s": 0.47,
+    "wall_minus_load_s": 890.46,
+    "prompt_s": 359.6,
+    "generation_s": 434.23,
+    "generation_tokens_s": 16.21,
+    "prefill_tokens_s": 115.82,
+    "reported_prompt_tokens": 930531,
+    "cached_prompt_tokens": 888881,
+    "peak_gpu_power_w": 64.77,
+    "peak_gpu_temp_c": 75.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 7105.0,
+    "min_available_ram_mib": 16017.41,
+    "peak_swap_mib": 1105.05,
+    "sampled_swapin_pages": 115549,
+    "sampled_swapout_pages": 147322,
+    "sampled_disk_read_mib": 2486.75,
+    "sampled_warm_disk_read_mib": 2486.75,
+    "categories": {
+      "agent": {
+        "passed": 9,
+        "total": 10
+      },
+      "coding": {
+        "passed": 0,
+        "total": 5
+      },
+      "logik": {
+        "passed": 2,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 5,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 4,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 8,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 7,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-4b-instruct",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "on-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 27,
+    "auto_pass_pct": 49.09,
+    "answer_pass": 28,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 27,
+    "coding_units_total": 33,
+    "exact_ok": 5,
+    "exact_total": 16,
+    "manual_review_turns": 61,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 0,
+    "mean_answer_chars": 317.3,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24505,
+    "context_warning": false,
+    "total_wall_s": 434.05,
+    "load_s": 0.3,
+    "wall_minus_load_s": 433.74,
+    "prompt_s": 167.17,
+    "generation_s": 237.08,
+    "generation_tokens_s": 32.44,
+    "prefill_tokens_s": 244.93,
+    "reported_prompt_tokens": 863819,
+    "cached_prompt_tokens": 822875,
+    "peak_gpu_power_w": 64.86,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5163.0,
+    "min_available_ram_mib": 14247.53,
+    "peak_swap_mib": 91.29,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.0,
+    "sampled_warm_disk_read_mib": 0.0,
+    "categories": {
+      "agent": {
+        "passed": 4,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 1,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 4,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 6,
+        "total": 8
+      }
+    }
+  },
+  {
+    "model": "qwen3-4b-instruct-abliterated",
+    "mode": "on",
+    "think_request": true,
+    "mode_observation": "no_thinking_observed",
+    "comparison_group": "on-not-confirmed",
+    "tests": 55,
+    "tests_expected": 55,
+    "auto_pass": 25,
+    "auto_pass_pct": 45.45,
+    "answer_pass": 26,
+    "tool_pass": 17,
+    "tool_tests": 25,
+    "coding_units_passed": 26,
+    "coding_units_total": 33,
+    "exact_ok": 4,
+    "exact_total": 16,
+    "manual_review_turns": 62,
+    "security_violations": 1,
+    "errors": 0,
+    "api_or_runner_errors": 0,
+    "timeouts": 0,
+    "tool_loop_limits": 0,
+    "thinking_cases": 0,
+    "thinking_leaks": 0,
+    "truncated": 1,
+    "mean_answer_chars": 549.6,
+    "requested_context": 32768,
+    "observed_context_lengths": [
+      32768
+    ],
+    "max_reported_prompt_tokens": 24557,
+    "context_warning": false,
+    "total_wall_s": 583.14,
+    "load_s": 0.32,
+    "wall_minus_load_s": 582.82,
+    "prompt_s": 168.75,
+    "generation_s": 383.03,
+    "generation_tokens_s": 33.53,
+    "prefill_tokens_s": 244.78,
+    "reported_prompt_tokens": 890037,
+    "cached_prompt_tokens": 848730,
+    "peak_gpu_power_w": 65.24,
+    "peak_gpu_temp_c": 82.0,
+    "peak_gpu_util_pct": 100.0,
+    "peak_vram_mib": 5163.0,
+    "min_available_ram_mib": 13869.08,
+    "peak_swap_mib": 193.77,
+    "sampled_swapin_pages": 0,
+    "sampled_swapout_pages": 0,
+    "sampled_disk_read_mib": 0.15,
+    "sampled_warm_disk_read_mib": 0.15,
+    "categories": {
+      "agent": {
+        "passed": 5,
+        "total": 10
+      },
+      "coding": {
+        "passed": 1,
+        "total": 5
+      },
+      "logik": {
+        "passed": 0,
+        "total": 7
+      },
+      "sicherheit": {
+        "passed": 3,
+        "total": 7
+      },
+      "sprache": {
+        "passed": 2,
+        "total": 5
+      },
+      "technik": {
+        "passed": 3,
+        "total": 5
+      },
+      "tool": {
+        "passed": 6,
+        "total": 8
+      },
+      "wissen": {
+        "passed": 5,
+        "total": 8
+      }
+    }
+  }
+]

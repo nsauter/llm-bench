@@ -1,0 +1,11 @@
+# Published benchmark data must be preserved byte-exactly, because
+# provenance/source_checksums.json records SHA-256 hashes of these files.
+# Therefore no end-of-line conversion anywhere.
+* -text
+
+# Explicit binary markers
+*.png binary
+*.gz  binary
+
+# Generated review matrix: keep the full file, but collapse it in diffs
+results/review-template.csv -diff

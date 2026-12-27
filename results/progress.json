@@ -1,0 +1,10 @@
+{
+  "status": "finished",
+  "models": {
+    "complete": 42,
+    "failed": 5
+  },
+  "completed_quality_cases": 4589,
+  "output": "/mnt/model-library/results/benchmark-v5.1",
+  "finished_at": "2026-12-16T15:27:17.473430+00:00"
+}

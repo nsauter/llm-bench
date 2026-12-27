@@ -1,0 +1,1908 @@
+{
+  "occ-4b-q8": {
+    "status": "complete",
+    "model": {
+      "id": "occ-4b-q8",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "bartowski/occ-ai_OCC-4B-GGUF",
+      "quant": "Q8_0",
+      "url": "https://huggingface.co/bartowski/occ-ai_OCC-4B-GGUF",
+      "api": "https://huggingface.co/api/models/bartowski/occ-ai_OCC-4B-GGUF?blobs=true",
+      "filename": null,
+      "download_url": null,
+      "note": "Original shortlist; high precision."
+    },
+    "result": {
+      "revision": "2a89c8171529454faaa489395a862be20b86689a",
+      "files": [
+        {
+          "path": "gguf/occ-4b-q8/occ-ai_OCC-4B-Q8_0.gguf",
+          "size": 4610577664,
+          "sha256": "fcad3c431df0e5fbead003cf9cf31d463f71e451c26e1c6ff647f0528cd30492",
+          "url": "https://huggingface.co/bartowski/occ-ai_OCC-4B-GGUF/resolve/2a89c8171529454faaa489395a862be20b86689a/occ-ai_OCC-4B-Q8_0.gguf",
+          "upstream_sha256": "fcad3c431df0e5fbead003cf9cf31d463f71e451c26e1c6ff647f0528cd30492"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:06:20.246562+01:00"
+  },
+  "spark-x2.6-4b": {
+    "status": "complete",
+    "model": {
+      "id": "spark-x2.6-4b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "SparkLLM/Spark-X2.6-4B:latest",
+      "url": "https://ollama.com/SparkLLM/Spark-X2.6-4B:latest",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/SparkLLM/Spark-X2.6-4B/latest",
+      "manifest_sha256": "dca080a55cdd4a340eed2b4a99f95c5af09bb6f7e6f241ea7e2fbe42169124f9",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-b601238842e5bbd0d3571f160cdb829f247ebe3a1031974615d8a52d7e28cadb",
+          "size": 119,
+          "sha256": "b601238842e5bbd0d3571f160cdb829f247ebe3a1031974615d8a52d7e28cadb"
+        },
+        {
+          "path": "ollama/blobs/sha256-1fcf934d5baab142ea66a508e0ef423854659f223f72248d2de31476ff6954a7",
+          "size": 8229921024,
+          "sha256": "1fcf934d5baab142ea66a508e0ef423854659f223f72248d2de31476ff6954a7"
+        },
+        {
+          "path": "ollama/blobs/sha256-44ca4d700630e9a402cb439007132da135b2ca5329985b7f8944d04b7d59f43a",
+          "size": 493,
+          "sha256": "44ca4d700630e9a402cb439007132da135b2ca5329985b7f8944d04b7d59f43a"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:17:32.104323+01:00"
+  },
+  "lfm3-1.7b": {
+    "status": "complete",
+    "model": {
+      "id": "lfm3-1.7b",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "ggml-org/LFM3-1.7B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/ggml-org/LFM3-1.7B-GGUF",
+      "api": "https://huggingface.co/api/models/ggml-org/LFM3-1.7B-GGUF?blobs=true",
+      "filename": null,
+      "download_url": null,
+      "note": ""
+    },
+    "result": {
+      "revision": "cd9c33738657dc76400006d225cf198afef8bfc9",
+      "files": [
+        {
+          "path": "gguf/lfm3-1.7b/LFM3-1.7B-Q4_K_M.gguf",
+          "size": 1099627776,
+          "sha256": "5ba1edf4bc3571bf0a093335eb5adef0685a7a4196404a3f5e425af3545857bf",
+          "url": "https://huggingface.co/ggml-org/LFM3-1.7B-GGUF/resolve/cd9c33738657dc76400006d225cf198afef8bfc9/LFM3-1.7B-Q4_K_M.gguf",
+          "upstream_sha256": "5ba1edf4bc3571bf0a093335eb5adef0685a7a4196404a3f5e425af3545857bf"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:19:03.534918+01:00"
+  },
+  "qwen3-4b-instruct": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3-4b-instruct",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "url": "https://ollama.com/library/qwen3:4b-instruct-2507-q4_K_M",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3/4b-instruct-2507-q4_K_M",
+      "manifest_sha256": "6214d088d3846e16c9fe00adcbabdbfddc61ce4a70daacc46cb2310c38603054",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-b72accf9724e93698c57cbd3b1af2d3341b3d05ec2089d86d273d97964853cd2",
+          "size": 487,
+          "sha256": "b72accf9724e93698c57cbd3b1af2d3341b3d05ec2089d86d273d97964853cd2"
+        },
+        {
+          "path": "ollama/blobs/sha256-85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9",
+          "size": 2497280480,
+          "sha256": "85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9"
+        },
+        {
+          "path": "ollama/blobs/sha256-eade0a07cac7712787bbce23d12f9306adb4781d873d1df6e16f7840fa37afec",
+          "size": 1379,
+          "sha256": "eade0a07cac7712787bbce23d12f9306adb4781d873d1df6e16f7840fa37afec"
+        },
+        {
+          "path": "ollama/blobs/sha256-d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+          "size": 11338,
+          "sha256": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12"
+        },
+        {
+          "path": "ollama/blobs/sha256-0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a",
+          "size": 119,
+          "sha256": "0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a"
+        },
+        {
+          "path": "ollama/blobs/sha256-0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+          "size": 859,
+          "sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:22:31.669656+01:00"
+  },
+  "qwen3-4b": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3-4b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "qwen3:4b",
+      "url": "https://ollama.com/library/qwen3:4b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3/4b",
+      "manifest_sha256": "31d9857b5705086d352d4d6db04e86c5d0f6a2b5d59a4dc7ce5cdb271ccf9141",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-e18a783aae5525fd2852fc94c985541a77e791e034abc2d3056474d59de336fc",
+          "size": 487,
+          "sha256": "e18a783aae5525fd2852fc94c985541a77e791e034abc2d3056474d59de336fc"
+        },
+        {
+          "path": "ollama/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+          "size": 2497280480,
+          "sha256": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f"
+        },
+        {
+          "path": "ollama/blobs/sha256-2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9",
+          "size": 1506,
+          "sha256": "2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9"
+        },
+        {
+          "path": "ollama/blobs/sha256-d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+          "size": 11338,
+          "sha256": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12"
+        },
+        {
+          "path": "ollama/blobs/sha256-cff3f395ef3756ab63e58b0ad1b32bb6f802905cae1472e6a12034e4246fbbdb",
+          "size": 120,
+          "sha256": "cff3f395ef3756ab63e58b0ad1b32bb6f802905cae1472e6a12034e4246fbbdb"
+        },
+        {
+          "path": "ollama/blobs/sha256-359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+          "size": 859,
+          "sha256": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:25:57.853383+01:00"
+  },
+  "nanbeige4.3-3b": {
+    "status": "complete",
+    "model": {
+      "id": "nanbeige4.3-3b",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+      "api": "https://huggingface.co/api/models/Nanbeige/Nanbeige4.3-3B-GGUF?blobs=true",
+      "filename": "Nanbeige4.3-3B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/main/Nanbeige4.3-3B-Q4_K_M.gguf",
+      "note": ""
+    },
+    "result": {
+      "revision": "fe50591c889c2beeb957f0bc39a9bec23783846f",
+      "files": [
+        {
+          "path": "gguf/nanbeige4.3-3b/Nanbeige4.3-3B-Q4_K_M.gguf",
+          "size": 2793675360,
+          "sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/fe50591c889c2beeb957f0bc39a9bec23783846f/Nanbeige4.3-3B-Q4_K_M.gguf",
+          "upstream_sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:29:47.512170+01:00"
+  },
+  "neohorse-4b": {
+    "status": "complete",
+    "model": {
+      "id": "neohorse-4b",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "TokenRhythm/NeoHorse-1-4B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/TokenRhythm/NeoHorse-1-4B-GGUF",
+      "api": "https://huggingface.co/api/models/TokenRhythm/NeoHorse-1-4B-GGUF?blobs=true",
+      "filename": null,
+      "download_url": null,
+      "note": ""
+    },
+    "result": {
+      "revision": "3c5d58ca82e580b5b0b3ce6eeffd34ac7d0fd95a",
+      "files": [
+        {
+          "path": "gguf/neohorse-4b/NeoHorse-1-4B-Q4_K_M.gguf",
+          "size": 2708804352,
+          "sha256": "7da8ac6219b0aaa21b58cb26c1ec6826b478449215a3b0448742e1cda60fa2b4",
+          "url": "https://huggingface.co/TokenRhythm/NeoHorse-1-4B-GGUF/resolve/3c5d58ca82e580b5b0b3ce6eeffd34ac7d0fd95a/NeoHorse-1-4B-Q4_K_M.gguf",
+          "upstream_sha256": "7da8ac6219b0aaa21b58cb26c1ec6826b478449215a3b0448742e1cda60fa2b4"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:33:31.399208+01:00"
+  },
+  "agents-a1-4b": {
+    "status": "complete",
+    "model": {
+      "id": "agents-a1-4b",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "InternScience/Agents-A1-4B-Q4_K_M-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/InternScience/Agents-A1-4B-Q4_K_M-GGUF",
+      "api": "https://huggingface.co/api/models/InternScience/Agents-A1-4B-Q4_K_M-GGUF?blobs=true",
+      "filename": "Agents-A1-4B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/InternScience/Agents-A1-4B-Q4_K_M-GGUF/resolve/main/Agents-A1-4B-Q4_K_M.gguf",
+      "note": ""
+    },
+    "result": {
+      "revision": "d92b02e27074b27542384f72bc0e72203c970f0f",
+      "files": [
+        {
+          "path": "gguf/agents-a1-4b/Agents-A1-4B-Q4_K_M.gguf",
+          "size": 2708805312,
+          "sha256": "d93c393a9bd5139a4b5cfe24d31ef553c5a497bfb8afec178a354ecbf508f062",
+          "url": "https://huggingface.co/InternScience/Agents-A1-4B-Q4_K_M-GGUF/resolve/d92b02e27074b27542384f72bc0e72203c970f0f/Agents-A1-4B-Q4_K_M.gguf",
+          "upstream_sha256": "d93c393a9bd5139a4b5cfe24d31ef553c5a497bfb8afec178a354ecbf508f062"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:37:13.316267+01:00"
+  },
+  "nemotron-3-nano-4b": {
+    "status": "complete",
+    "model": {
+      "id": "nemotron-3-nano-4b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "nemotron-3-nano:4b",
+      "url": "https://ollama.com/library/nemotron-3-nano:4b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/nemotron-3-nano/4b",
+      "manifest_sha256": "0f08538f4a107095718324abf183c9c15a979807b6df8138b8fc8eb90779d3cc",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-1c309ae5e93ede03f48f4bdbfd1b50d1780f2c3bcdc82f4569e20f0c33878db9",
+          "size": 499,
+          "sha256": "1c309ae5e93ede03f48f4bdbfd1b50d1780f2c3bcdc82f4569e20f0c33878db9"
+        },
+        {
+          "path": "ollama/blobs/sha256-527db2cf6c705d8fabb95693d038d9c06b4a2b0b8b0a4bbdbd01212d37242970",
+          "size": 2837586496,
+          "sha256": "527db2cf6c705d8fabb95693d038d9c06b4a2b0b8b0a4bbdbd01212d37242970"
+        },
+        {
+          "path": "ollama/blobs/sha256-355e036064fa9b3a96ce0cdbb69abe54f5c7ce0b6aa2c7d5f8ec8580b011c20e",
+          "size": 10124,
+          "sha256": "355e036064fa9b3a96ce0cdbb69abe54f5c7ce0b6aa2c7d5f8ec8580b011c20e"
+        },
+        {
+          "path": "ollama/blobs/sha256-12e88b2a8727339b5a4a8b3e2d0d637ac1c61085b1072e77865f0c25d6e468eb",
+          "size": 28,
+          "sha256": "12e88b2a8727339b5a4a8b3e2d0d637ac1c61085b1072e77865f0c25d6e468eb"
+        },
+        {
+          "path": "ollama/blobs/sha256-28e2e9e36b77f48c4862b7293b6e4b984906e54ded4fac2163641cde93fe625c",
+          "size": 470,
+          "sha256": "28e2e9e36b77f48c4862b7293b6e4b984906e54ded4fac2163641cde93fe625c"
+        },
+        {
+          "path": "ollama/blobs/sha256-d94b6dfae26d340fd16599d8cd5301945bb42b6bd7a7c70f2078559562f60cbe",
+          "size": 745,
+          "sha256": "d94b6dfae26d340fd16599d8cd5301945bb42b6bd7a7c70f2078559562f60cbe"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:41:10.745479+01:00"
+  },
+  "granite4.2-3b": {
+    "status": "complete",
+    "model": {
+      "id": "granite4.2-3b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "granite4.2:3b",
+      "url": "https://ollama.com/library/granite4.2:3b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/granite4.2/3b",
+      "manifest_sha256": "6e6919c478938d82774e4b82a341629ca1e80ac7d2a91b5e39ee229a2ea56e47",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-0946fa72593248201cedb81b487d08408461bb8b5a1a7d4c32ddb23e7a0f66cd",
+          "size": 417,
+          "sha256": "0946fa72593248201cedb81b487d08408461bb8b5a1a7d4c32ddb23e7a0f66cd"
+        },
+        {
+          "path": "ollama/blobs/sha256-20e436143017578687f7f848225cc6c6038126c84149192229c7dff6e4e0f427",
+          "size": 2244012160,
+          "sha256": "20e436143017578687f7f848225cc6c6038126c84149192229c7dff6e4e0f427"
+        },
+        {
+          "path": "ollama/blobs/sha256-58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+          "size": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "path": "ollama/blobs/sha256-02897ca0d6a33881b1581b775af2884e9eed3ea9b7db8141e0dc0ef2e707fd18",
+          "size": 31,
+          "sha256": "02897ca0d6a33881b1581b775af2884e9eed3ea9b7db8141e0dc0ef2e707fd18"
+        },
+        {
+          "path": "ollama/blobs/sha256-40577dc168a3a9ad34e9a1234e0c2570be86097fa75a236d4574ae985705d3c4",
+          "size": 825,
+          "sha256": "40577dc168a3a9ad34e9a1234e0c2570be86097fa75a236d4574ae985705d3c4"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:44:16.512402+01:00"
+  },
+  "minicpm5-2b": {
+    "status": "complete",
+    "model": {
+      "id": "minicpm5-2b",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "openbmb/MiniCPM5-2B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-2B-GGUF",
+      "api": "https://huggingface.co/api/models/openbmb/MiniCPM5-2B-GGUF?blobs=true",
+      "filename": "MiniCPM5-2B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/openbmb/MiniCPM5-2B-GGUF/resolve/main/MiniCPM5-2B-Q4_K_M.gguf",
+      "note": ""
+    },
+    "result": {
+      "revision": "8ad02b786ab81e33d465e1c80562640c55ab2877",
+      "files": [
+        {
+          "path": "gguf/minicpm5-2b/MiniCPM5-2B-Q4_K_M.gguf",
+          "size": 1561318368,
+          "sha256": "ec2d5801640099e97d8d7e8003ad4d81f336e757811f03a26173dddf386602fd",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-2B-GGUF/resolve/8ad02b786ab81e33d465e1c80562640c55ab2877/MiniCPM5-2B-Q4_K_M.gguf",
+          "upstream_sha256": "ec2d5801640099e97d8d7e8003ad4d81f336e757811f03a26173dddf386602fd"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:46:26.397805+01:00"
+  },
+  "gemma4-e2b": {
+    "status": "complete",
+    "model": {
+      "id": "gemma4-e2b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "gemma4:e2b",
+      "url": "https://ollama.com/library/gemma4:e2b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/gemma4/e2b",
+      "manifest_sha256": "0e419d493d3e11b4c49714cdef0c598b632d3e0922ff08f894115ad0e90cdec8",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-3ff8a734c316b74964b7c7f7318e56ad85077da655a985aaa73f466c450d993a",
+          "size": 241,
+          "sha256": "3ff8a734c316b74964b7c7f7318e56ad85077da655a985aaa73f466c450d993a"
+        },
+        {
+          "path": "ollama/blobs/sha256-6dd7ac24fe13a238898e16e253ebc7a72fa27fb83f2658c2f6c241df3af5937d",
+          "size": 3502493472,
+          "sha256": "6dd7ac24fe13a238898e16e253ebc7a72fa27fb83f2658c2f6c241df3af5937d"
+        },
+        {
+          "path": "ollama/blobs/sha256-7ba3bbacdf1b6959c27f0470defa080942c5a1f37e539b09ff1668c1e6265900",
+          "size": 986833664,
+          "sha256": "7ba3bbacdf1b6959c27f0470defa080942c5a1f37e539b09ff1668c1e6265900"
+        },
+        {
+          "path": "ollama/blobs/sha256-dd57b3b7308f65058f87be2e546c0aed07c84731426980f5aff28160fe1df9fb",
+          "size": 97817696,
+          "sha256": "dd57b3b7308f65058f87be2e546c0aed07c84731426980f5aff28160fe1df9fb"
+        },
+        {
+          "path": "ollama/blobs/sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13,
+          "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+        },
+        {
+          "path": "ollama/blobs/sha256-7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+          "size": 11355,
+          "sha256": "7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2"
+        },
+        {
+          "path": "ollama/blobs/sha256-2365fbb6d97bf654fdda0353b7505baa2254c662122cff0f153e4b47e6220ded",
+          "size": 64,
+          "sha256": "2365fbb6d97bf654fdda0353b7505baa2254c662122cff0f153e4b47e6220ded"
+        },
+        {
+          "path": "ollama/blobs/sha256-862c9e801351fee55b3df20bd5c95aff27bd2bcaab0896daaee8136a6ab08940",
+          "size": 470,
+          "sha256": "862c9e801351fee55b3df20bd5c95aff27bd2bcaab0896daaee8136a6ab08940"
+        },
+        {
+          "path": "ollama/blobs/sha256-b37049369adfe3d2b653af0ab301a062ca5cbe96ace6aa0d3f2559ee9b563fc2",
+          "size": 1552,
+          "sha256": "b37049369adfe3d2b653af0ab301a062ca5cbe96ace6aa0d3f2559ee9b563fc2"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:53:07.959503+01:00"
+  },
+  "qwen3.5-4b": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3.5-4b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "qwen3.5:4b",
+      "url": "https://ollama.com/library/qwen3.5:4b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3.5/4b",
+      "manifest_sha256": "e0b8c85c75aad2573ff49bec177ebb1013772fba665a53d64c04266439a2222d",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-788a4d94bc3f431ac0cd067005be4b838a09330427962952420b05d10ecf84db",
+          "size": 177,
+          "sha256": "788a4d94bc3f431ac0cd067005be4b838a09330427962952420b05d10ecf84db"
+        },
+        {
+          "path": "ollama/blobs/sha256-e56a899b1540860385465756dd308c84417410b94dbc1c380adffd20a921ca60",
+          "size": 675569120,
+          "sha256": "e56a899b1540860385465756dd308c84417410b94dbc1c380adffd20a921ca60"
+        },
+        {
+          "path": "ollama/blobs/sha256-a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+          "size": 2648593216,
+          "sha256": "a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50"
+        },
+        {
+          "path": "ollama/blobs/sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13,
+          "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+        },
+        {
+          "path": "ollama/blobs/sha256-50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+          "size": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "path": "ollama/blobs/sha256-9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff",
+          "size": 65,
+          "sha256": "9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff"
+        },
+        {
+          "path": "ollama/blobs/sha256-492e37dc69072c5a189a0cf21d32d844c983d599e4553a1e4d2ebd3f6b1299e2",
+          "size": 470,
+          "sha256": "492e37dc69072c5a189a0cf21d32d844c983d599e4553a1e4d2ebd3f6b1299e2"
+        },
+        {
+          "path": "ollama/blobs/sha256-d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+          "size": 1088,
+          "sha256": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+        }
+      ]
+    },
+    "at": "2026-12-12T00:57:44.399656+01:00"
+  },
+  "spark-x2.6-1.7b": {
+    "status": "complete",
+    "model": {
+      "id": "spark-x2.6-1.7b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "SparkLLM/Spark-X2.6-1.7B:latest",
+      "url": "https://ollama.com/SparkLLM/Spark-X2.6-1.7B:latest",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/SparkLLM/Spark-X2.6-1.7B/latest",
+      "manifest_sha256": "e39ec73dda9ad23ab7390186849b35a759fe2dd0ffe323c22f363faa545da1c3",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-3976de07878711ea9e30dc3fa9a3e77443b73a7a7f6c7c3c83c802774c8de477",
+          "size": 119,
+          "sha256": "3976de07878711ea9e30dc3fa9a3e77443b73a7a7f6c7c3c83c802774c8de477"
+        },
+        {
+          "path": "ollama/blobs/sha256-7d88f9eb7b131cb729aef8d0ab95d15e387f8fe58c0b501bacc7729e8585a220",
+          "size": 3420932640,
+          "sha256": "7d88f9eb7b131cb729aef8d0ab95d15e387f8fe58c0b501bacc7729e8585a220"
+        },
+        {
+          "path": "ollama/blobs/sha256-4bc4b1b92cfdf37a64f57636906b2e23db606654b471636054b17ca4656bd037",
+          "size": 495,
+          "sha256": "4bc4b1b92cfdf37a64f57636906b2e23db606654b471636054b17ca4656bd037"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:02:53.283186+01:00"
+  },
+  "lfm2.5-2.6b": {
+    "status": "complete",
+    "model": {
+      "id": "lfm2.5-2.6b",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "LiquidAI/LFM2.5-2.6B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-2.6B-GGUF",
+      "api": "https://huggingface.co/api/models/LiquidAI/LFM2.5-2.6B-GGUF?blobs=true",
+      "filename": null,
+      "download_url": null,
+      "note": ""
+    },
+    "result": {
+      "revision": "e7caca5d835a3901a8e0d63e94009429bafafdfc",
+      "files": [
+        {
+          "path": "gguf/lfm2.5-2.6b/LFM2.5-2.6B-Q4_K_M.gguf",
+          "size": 1674455040,
+          "sha256": "02a8b7e17487d326e46d68ce0ba24211e1b80a14c4cd0597fa73c1cd697f52ed",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-2.6B-GGUF/resolve/e7caca5d835a3901a8e0d63e94009429bafafdfc/LFM2.5-2.6B-Q4_K_M.gguf",
+          "upstream_sha256": "02a8b7e17487d326e46d68ce0ba24211e1b80a14c4cd0597fa73c1cd697f52ed"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:05:11.380062+01:00"
+  },
+  "ministral-3-3b": {
+    "status": "complete",
+    "model": {
+      "id": "ministral-3-3b",
+      "kind": "ollama",
+      "group": "small",
+      "tag": "ministral-3:3b",
+      "url": "https://ollama.com/library/ministral-3:3b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/ministral-3/3b",
+      "manifest_sha256": "1814c22fd82af275b2aa88073a99ba71c9030a11b7449571d407a4594d68034e",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-12d848b3c47b6e7f93897fb9f8ba7d2d6d9417e6794e029f8450669cfa430793",
+          "size": 514,
+          "sha256": "12d848b3c47b6e7f93897fb9f8ba7d2d6d9417e6794e029f8450669cfa430793"
+        },
+        {
+          "path": "ollama/blobs/sha256-910e4bf4e2338f181e99796d7452404e85c1b6bbbf8cd0bb094672cf9b6f2f22",
+          "size": 2953825504,
+          "sha256": "910e4bf4e2338f181e99796d7452404e85c1b6bbbf8cd0bb094672cf9b6f2f22"
+        },
+        {
+          "path": "ollama/blobs/sha256-24c6226aca35b16350187fb9125e7cb4e746795c78edd3cb1de45654c7e77181",
+          "size": 3413,
+          "sha256": "24c6226aca35b16350187fb9125e7cb4e746795c78edd3cb1de45654c7e77181"
+        },
+        {
+          "path": "ollama/blobs/sha256-43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+          "size": 11356,
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        },
+        {
+          "path": "ollama/blobs/sha256-e0daf17ff83eace4813f9e8554b262f6cc33ad880ff8df41a156ff9ef5522ddb",
+          "size": 21,
+          "sha256": "e0daf17ff83eace4813f9e8554b262f6cc33ad880ff8df41a156ff9ef5522ddb"
+        },
+        {
+          "path": "ollama/blobs/sha256-f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d",
+          "size": 858,
+          "sha256": "f04aa1c738f64e13c625b82ae92504fc0260fa6723b509ed1ece0fa188179b1d"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:09:18.311541+01:00"
+  },
+  "nemotron-bolt-e2b": {
+    "status": "complete",
+    "model": {
+      "id": "nemotron-bolt-e2b",
+      "kind": "gguf",
+      "group": "small",
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "api": "https://huggingface.co/api/models/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB?blobs=true",
+      "filename": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/resolve/main/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+      "note": "Smaller Bolt, 4.09 GB Q4_K_M."
+    },
+    "result": {
+      "revision": "2d9e14bfc11f514814d65fd3c1f7126ded6cc524",
+      "files": [
+        {
+          "path": "gguf/nemotron-bolt-e2b/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+          "size": 4094252352,
+          "sha256": "ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/resolve/2d9e14bfc11f514814d65fd3c1f7126ded6cc524/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+          "upstream_sha256": "ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:15:24.832322+01:00"
+  },
+  "gemma4-e4b": {
+    "status": "complete",
+    "model": {
+      "id": "gemma4-e4b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "gemma4:e4b",
+      "url": "https://ollama.com/library/gemma4:e4b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/gemma4/e4b",
+      "manifest_sha256": "ccd2e5fbe4af129173bfdbabe85a93e195c01460860a8a2066efe4d9362dc6f2",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-7ca1ae564b24fefd47da34cc579b906b75024860ed4e5bfbfa6d6cbd9777cee5",
+          "size": 241,
+          "sha256": "7ca1ae564b24fefd47da34cc579b906b75024860ed4e5bfbfa6d6cbd9777cee5"
+        },
+        {
+          "path": "ollama/blobs/sha256-370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c",
+          "size": 5493439296,
+          "sha256": "370c2879f17648d337b0ab4e208fdce348e24d1060064e93d7645daafd56d39c"
+        },
+        {
+          "path": "ollama/blobs/sha256-4cb21b935cd7e79daed76f3154e82f2f160ad7a9d8d22cb5f14c7b93d5fb38ba",
+          "size": 991552256,
+          "sha256": "4cb21b935cd7e79daed76f3154e82f2f160ad7a9d8d22cb5f14c7b93d5fb38ba"
+        },
+        {
+          "path": "ollama/blobs/sha256-05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2",
+          "size": 98653280,
+          "sha256": "05612e54110f8f68bade01dfcc546cdc6914d11dde0b650a65f263f0f87bbbd2"
+        },
+        {
+          "path": "ollama/blobs/sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13,
+          "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+        },
+        {
+          "path": "ollama/blobs/sha256-7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+          "size": 11355,
+          "sha256": "7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2"
+        },
+        {
+          "path": "ollama/blobs/sha256-2365fbb6d97bf654fdda0353b7505baa2254c662122cff0f153e4b47e6220ded",
+          "size": 64,
+          "sha256": "2365fbb6d97bf654fdda0353b7505baa2254c662122cff0f153e4b47e6220ded"
+        },
+        {
+          "path": "ollama/blobs/sha256-009acb0d7fe10ad5a7bfc90d5a0262bf7e4f7ed5768c8eb9eb51c915b4db077f",
+          "size": 470,
+          "sha256": "009acb0d7fe10ad5a7bfc90d5a0262bf7e4f7ed5768c8eb9eb51c915b4db077f"
+        },
+        {
+          "path": "ollama/blobs/sha256-dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c",
+          "size": 1552,
+          "sha256": "dc35e8d9c6061baa6f0fa870975ab6932e2542b579b13ea0f199fa4bb7300c9c"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:24:23.348174+01:00"
+  },
+  "gemma4-12b-qat": {
+    "status": "complete",
+    "model": {
+      "id": "gemma4-12b-qat",
+      "kind": "gguf",
+      "group": "mid",
+      "repo": "google/gemma-4-12B-it-qat-q4_0-gguf",
+      "quant": "Q4_0",
+      "url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf",
+      "api": "https://huggingface.co/api/models/google/gemma-4-12B-it-qat-q4_0-gguf?blobs=true",
+      "filename": "gemma-4-12b-it-qat-q4_0.gguf",
+      "download_url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/gemma-4-12b-it-qat-q4_0.gguf",
+      "note": ""
+    },
+    "result": {
+      "revision": "29d097773436b69ff9feafd636ab4cf873786537",
+      "files": [
+        {
+          "path": "gguf/gemma4-12b-qat/gemma-4-12b-it-qat-q4_0.gguf",
+          "size": 6975879296,
+          "sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b",
+          "url": "https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/29d097773436b69ff9feafd636ab4cf873786537/gemma-4-12b-it-qat-q4_0.gguf",
+          "upstream_sha256": "93567e57a8fe10b23569b9d9ec38cd005deedf71e29477c421a4b83f418a538b"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:33:50.040355+01:00"
+  },
+  "granite4.2-8b": {
+    "status": "complete",
+    "model": {
+      "id": "granite4.2-8b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "granite4.2:8b",
+      "url": "https://ollama.com/library/granite4.2:8b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/granite4.2/8b",
+      "manifest_sha256": "9bdb609dda0430cec5391a9f552ca93aede41ea8cd5891fe62f7db44eeb22ef1",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-d86276ca46ace9753cefd3aaa5309b99a926479860916e87a873e332f8c79dfc",
+          "size": 417,
+          "sha256": "d86276ca46ace9753cefd3aaa5309b99a926479860916e87a873e332f8c79dfc"
+        },
+        {
+          "path": "ollama/blobs/sha256-16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311",
+          "size": 5347917952,
+          "sha256": "16a9369d0805f80b7377d25d87f937a90c05dc04ad79173a52001e42c9aab311"
+        },
+        {
+          "path": "ollama/blobs/sha256-58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+          "size": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "path": "ollama/blobs/sha256-02897ca0d6a33881b1581b775af2884e9eed3ea9b7db8141e0dc0ef2e707fd18",
+          "size": 31,
+          "sha256": "02897ca0d6a33881b1581b775af2884e9eed3ea9b7db8141e0dc0ef2e707fd18"
+        },
+        {
+          "path": "ollama/blobs/sha256-f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+          "size": 825,
+          "sha256": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:41:03.857468+01:00"
+  },
+  "ornith-1.5-9b": {
+    "status": "complete",
+    "model": {
+      "id": "ornith-1.5-9b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "ornith-1.5:9b",
+      "url": "https://ollama.com/library/ornith-1.5:9b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/ornith-1.5/9b",
+      "manifest_sha256": "4e3abcdcb78587e3709cc65607f590347deb217b5e45f48113734915548d0ef8",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-3d561cca0c790e33a88dd2ce5e4be9ee59176212b2fc62d7c4c2654821bc59d1",
+          "size": 153,
+          "sha256": "3d561cca0c790e33a88dd2ce5e4be9ee59176212b2fc62d7c4c2654821bc59d1"
+        },
+        {
+          "path": "ollama/blobs/sha256-852922174ee4f76621df26105333f1dfe2171cdfb60ebe5a4b013836681a8a77",
+          "size": 5629109056,
+          "sha256": "852922174ee4f76621df26105333f1dfe2171cdfb60ebe5a4b013836681a8a77"
+        },
+        {
+          "path": "ollama/blobs/sha256-2635637dd72b4d39a97331373a73366b69a0a6a14151b2a1da0a97b311e2461f",
+          "size": 921704448,
+          "sha256": "2635637dd72b4d39a97331373a73366b69a0a6a14151b2a1da0a97b311e2461f"
+        },
+        {
+          "path": "ollama/blobs/sha256-e5df7dcdd8a263994df62d610317e07be0d6af23f96fcbd8543273058fce575e",
+          "size": 610,
+          "sha256": "e5df7dcdd8a263994df62d610317e07be0d6af23f96fcbd8543273058fce575e"
+        }
+      ]
+    },
+    "at": "2026-12-12T01:53:59.673161+01:00"
+  },
+  "qwen3.5-9b": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3.5-9b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "qwen3.5:9b-q4_K_M",
+      "url": "https://ollama.com/library/qwen3.5:9b-q4_K_M",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3.5/9b-q4_K_M",
+      "manifest_sha256": "7dd7bb310c1f18ad132c7fd72e73d4f6cff2e916c596a818701d2a1269037c7f",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-08f9698c1116d2ba3d2c1751f6e98919823e13bb28ff5eb7451c7bc9b40907c5",
+          "size": 177,
+          "sha256": "08f9698c1116d2ba3d2c1751f6e98919823e13bb28ff5eb7451c7bc9b40907c5"
+        },
+        {
+          "path": "ollama/blobs/sha256-f836f08f921193f4d6b6a6952dba0a6fb116759d26a757bcb395d570d73976ca",
+          "size": 921704832,
+          "sha256": "f836f08f921193f4d6b6a6952dba0a6fb116759d26a757bcb395d570d73976ca"
+        },
+        {
+          "path": "ollama/blobs/sha256-02d45dc1cf451ba2475ac33b301c2dd8f985abe4c182ce04a1f2f5bf0260278d",
+          "size": 5629109120,
+          "sha256": "02d45dc1cf451ba2475ac33b301c2dd8f985abe4c182ce04a1f2f5bf0260278d"
+        },
+        {
+          "path": "ollama/blobs/sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13,
+          "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+        },
+        {
+          "path": "ollama/blobs/sha256-50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+          "size": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32"
+        },
+        {
+          "path": "ollama/blobs/sha256-9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff",
+          "size": 65,
+          "sha256": "9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff"
+        },
+        {
+          "path": "ollama/blobs/sha256-56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+          "size": 1088,
+          "sha256": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:03:20.352254+01:00"
+  },
+  "mimo-v2.6-distill-9b": {
+    "status": "complete",
+    "model": {
+      "id": "mimo-v2.6-distill-9b",
+      "kind": "gguf",
+      "group": "mid",
+      "repo": "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
+      "api": "https://huggingface.co/api/models/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF?blobs=true",
+      "filename": "MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/main/MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf",
+      "note": ""
+    },
+    "result": {
+      "revision": "4371da10c84fb26da3592d4cf312d24aa82b7b65",
+      "files": [
+        {
+          "path": "gguf/mimo-v2.6-distill-9b/MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf",
+          "size": 5841049120,
+          "sha256": "4bca6f18c73f72270c7a20c2ea2bea581de8246e318714277120369d34048c81",
+          "url": "https://huggingface.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/4371da10c84fb26da3592d4cf312d24aa82b7b65/MiMo-V2.6-Distill-Qwen-9B-Q4_K_M.gguf",
+          "upstream_sha256": "4bca6f18c73f72270c7a20c2ea2bea581de8246e318714277120369d34048c81"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:11:39.635568+01:00"
+  },
+  "neohorse-9b": {
+    "status": "complete",
+    "model": {
+      "id": "neohorse-9b",
+      "kind": "gguf",
+      "group": "mid",
+      "repo": "ngquocvinh/NeoHorse-1-9B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/ngquocvinh/NeoHorse-1-9B-GGUF",
+      "api": "https://huggingface.co/api/models/ngquocvinh/NeoHorse-1-9B-GGUF?blobs=true",
+      "filename": "NeoHorse-1-9B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/ngquocvinh/NeoHorse-1-9B-GGUF/resolve/main/NeoHorse-1-9B-Q4_K_M.gguf",
+      "note": ""
+    },
+    "result": {
+      "revision": "4e90268b40d67ec624df3f04258bb17d865ba802",
+      "files": [
+        {
+          "path": "gguf/neohorse-9b/NeoHorse-1-9B-Q4_K_M.gguf",
+          "size": 5629109376,
+          "sha256": "1c4cc21c4fcef3a7ff8d9005db72dc5223c59a06a800fcab40637e0b17acd5fa",
+          "url": "https://huggingface.co/ngquocvinh/NeoHorse-1-9B-GGUF/resolve/4e90268b40d67ec624df3f04258bb17d865ba802/NeoHorse-1-9B-Q4_K_M.gguf",
+          "upstream_sha256": "1c4cc21c4fcef3a7ff8d9005db72dc5223c59a06a800fcab40637e0b17acd5fa"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:19:15.962744+01:00"
+  },
+  "qwen3-vl-8b": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3-vl-8b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "qwen3-vl:8b",
+      "url": "https://ollama.com/library/qwen3-vl:8b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3-vl/8b",
+      "manifest_sha256": "7281ceccb1fb1cc8d83aa98aed0887d87de1e9b886527b0763edc060fbd075b0",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-0392486d6b5d62748f069599bfce3727b9e5c9ccb7145214f68f8c1627da5f5a",
+          "size": 206,
+          "sha256": "0392486d6b5d62748f069599bfce3727b9e5c9ccb7145214f68f8c1627da5f5a"
+        },
+        {
+          "path": "ollama/blobs/sha256-9c3e4853af40205c11b5d1000dfcf08e96454adfd872e48b934cd67d59ec3097",
+          "size": 5028391424,
+          "sha256": "9c3e4853af40205c11b5d1000dfcf08e96454adfd872e48b934cd67d59ec3097"
+        },
+        {
+          "path": "ollama/blobs/sha256-9a42417378dd18094b163f529239c42636ef487932f220d8763ab923e6a8a3cb",
+          "size": 1162568672,
+          "sha256": "9a42417378dd18094b163f529239c42636ef487932f220d8763ab923e6a8a3cb"
+        },
+        {
+          "path": "ollama/blobs/sha256-7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+          "size": 11355,
+          "sha256": "7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2"
+        },
+        {
+          "path": "ollama/blobs/sha256-f6417cb1e26962991f8e875a93f3cb0f92bc9b4955e004881251ccbf934a19d2",
+          "size": 42,
+          "sha256": "f6417cb1e26962991f8e875a93f3cb0f92bc9b4955e004881251ccbf934a19d2"
+        },
+        {
+          "path": "ollama/blobs/sha256-9cf69da2b16d097f7def535917c4b55a95d6c7ee5700eb69ab86b01b3cfca487",
+          "size": 1121,
+          "sha256": "9cf69da2b16d097f7def535917c4b55a95d6c7ee5700eb69ab86b01b3cfca487"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:27:41.396482+01:00"
+  },
+  "nemotron-bolt-e4b": {
+    "status": "complete",
+    "model": {
+      "id": "nemotron-bolt-e4b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "nemotron-3.5-bolt:e4b",
+      "url": "https://ollama.com/library/nemotron-3.5-bolt:e4b",
+      "note": "Official tag; compare with earlier Bolt baseline."
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/nemotron-3.5-bolt/e4b",
+      "manifest_sha256": "ac92ba90afd85c46b485859116f28b1b3cb29c4fc9537c60b2b2193d2b2d8019",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-525c80a224306e11b61ceda354e5018ef758f6d39cb8626d5def305f25d2d2de",
+          "size": 241,
+          "sha256": "525c80a224306e11b61ceda354e5018ef758f6d39cb8626d5def305f25d2d2de"
+        },
+        {
+          "path": "ollama/blobs/sha256-c8af2b8aea10a690a1d9491db744a9446660173cb38fc489612b556615a69612",
+          "size": 6180446208,
+          "sha256": "c8af2b8aea10a690a1d9491db744a9446660173cb38fc489612b556615a69612"
+        },
+        {
+          "path": "ollama/blobs/sha256-3507502e413925a5c827061c08ee234687a605f0daca438ff0d835e87dc49ea8",
+          "size": 991551808,
+          "sha256": "3507502e413925a5c827061c08ee234687a605f0daca438ff0d835e87dc49ea8"
+        },
+        {
+          "path": "ollama/blobs/sha256-8103aa42fd31fb661c3fbe8701d04d698ea2c5d09351dc3e8c9da639958de989",
+          "size": 736812096,
+          "sha256": "8103aa42fd31fb661c3fbe8701d04d698ea2c5d09351dc3e8c9da639958de989"
+        },
+        {
+          "path": "ollama/blobs/sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13,
+          "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+        },
+        {
+          "path": "ollama/blobs/sha256-bf6afc09321cbabba412015fa925ab9480d04859607f233b278334544937ea34",
+          "size": 2620,
+          "sha256": "bf6afc09321cbabba412015fa925ab9480d04859607f233b278334544937ea34"
+        },
+        {
+          "path": "ollama/blobs/sha256-abb75d7689d843119f50c5e88d8b4a3807965e04e320e623842cb43689da2ffc",
+          "size": 64,
+          "sha256": "abb75d7689d843119f50c5e88d8b4a3807965e04e320e623842cb43689da2ffc"
+        },
+        {
+          "path": "ollama/blobs/sha256-4354fecbfc04d627f7d13925ff1a29ef9f0f0a1843d04e9cc4957cffdabe5287",
+          "size": 470,
+          "sha256": "4354fecbfc04d627f7d13925ff1a29ef9f0f0a1843d04e9cc4957cffdabe5287"
+        },
+        {
+          "path": "ollama/blobs/sha256-69f2be39b309ade35ef04ee02507915f4cd839f6631e14425146cb6c9df3bd39",
+          "size": 1353,
+          "sha256": "69f2be39b309ade35ef04ee02507915f4cd839f6631e14425146cb6c9df3bd39"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:38:23.922439+01:00"
+  },
+  "lfm2-8b-a1b": {
+    "status": "complete",
+    "model": {
+      "id": "lfm2-8b-a1b",
+      "kind": "gguf",
+      "group": "mid",
+      "repo": "LiquidAI/LFM2-8B-A1B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/LiquidAI/LFM2-8B-A1B-GGUF",
+      "api": "https://huggingface.co/api/models/LiquidAI/LFM2-8B-A1B-GGUF?blobs=true",
+      "filename": null,
+      "download_url": null,
+      "note": ""
+    },
+    "result": {
+      "revision": "145e98524a2ed11d35a45e0080febcee063749b6",
+      "files": [
+        {
+          "path": "gguf/lfm2-8b-a1b/LFM2-8B-A1B-Q4_K_M.gguf",
+          "size": 5044779712,
+          "sha256": "d2185b22630fc68043dac7182f12e86e5ad14990229a90b6c9ad3f4421ddaf82",
+          "url": "https://huggingface.co/LiquidAI/LFM2-8B-A1B-GGUF/resolve/145e98524a2ed11d35a45e0080febcee063749b6/LFM2-8B-A1B-Q4_K_M.gguf",
+          "upstream_sha256": "d2185b22630fc68043dac7182f12e86e5ad14990229a90b6c9ad3f4421ddaf82"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:45:22.365236+01:00"
+  },
+  "lfm2.5-8b": {
+    "status": "complete",
+    "model": {
+      "id": "lfm2.5-8b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "lfm2.5:8b",
+      "url": "https://ollama.com/library/lfm2.5:8b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/lfm2.5/8b",
+      "manifest_sha256": "ebb9764869ce40b64c7a84b2020e9f1e3e4f8d2b9271bfadaa95cf60257f694f",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-18c8fd148a015b57c7322a4a76185668c1f4fbfaeac52234f3102a1e48cd3087",
+          "size": 480,
+          "sha256": "18c8fd148a015b57c7322a4a76185668c1f4fbfaeac52234f3102a1e48cd3087"
+        },
+        {
+          "path": "ollama/blobs/sha256-63c9be0cc3d5d7b0377161064a74c82b1a5a6ee9ba4a9a3cf034293d6dd09282",
+          "size": 5156064416,
+          "sha256": "63c9be0cc3d5d7b0377161064a74c82b1a5a6ee9ba4a9a3cf034293d6dd09282"
+        },
+        {
+          "path": "ollama/blobs/sha256-058cb51ed3d592a7bf27945e31eb8a2657ea72c46b7a97672a4814a90786071c",
+          "size": 10576,
+          "sha256": "058cb51ed3d592a7bf27945e31eb8a2657ea72c46b7a97672a4814a90786071c"
+        },
+        {
+          "path": "ollama/blobs/sha256-e57cad4daa6c59ab888f1247464192a9cbbbff6061234f4033a08e4190ec58f8",
+          "size": 53,
+          "sha256": "e57cad4daa6c59ab888f1247464192a9cbbbff6061234f4033a08e4190ec58f8"
+        },
+        {
+          "path": "ollama/blobs/sha256-9cf756159fc2f3b9128c6a3f544ec90c5e9b8afdbb4179a57b8aea9de589cfb2",
+          "size": 709,
+          "sha256": "9cf756159fc2f3b9128c6a3f544ec90c5e9b8afdbb4179a57b8aea9de589cfb2"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:52:22.568198+01:00"
+  },
+  "granite4-tiny-h": {
+    "status": "complete",
+    "model": {
+      "id": "granite4-tiny-h",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "granite4:tiny-h",
+      "url": "https://ollama.com/library/granite4:tiny-h",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/granite4/tiny-h",
+      "manifest_sha256": "1da8cadb9b69a0ff5ec7d6a08f4f7dcd127f663f2932ba59bc512173eda6433d",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-3b1ca2fbeaf69a0e7f94e010fd9e33c043d944f7f60c823fc9d0c49843c67c3f",
+          "size": 429,
+          "sha256": "3b1ca2fbeaf69a0e7f94e010fd9e33c043d944f7f60c823fc9d0c49843c67c3f"
+        },
+        {
+          "path": "ollama/blobs/sha256-491ba81786c46a345a5da9a60cdb9f9a3056960c8411dd857153c194b1f91313",
+          "size": 4230976352,
+          "sha256": "491ba81786c46a345a5da9a60cdb9f9a3056960c8411dd857153c194b1f91313"
+        },
+        {
+          "path": "ollama/blobs/sha256-0f6ec9740c765c3fb0dc38fe25f4d283c3bc1ede32b76f81c3a971daef20f76c",
+          "size": 7082,
+          "sha256": "0f6ec9740c765c3fb0dc38fe25f4d283c3bc1ede32b76f81c3a971daef20f76c"
+        },
+        {
+          "path": "ollama/blobs/sha256-cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "ollama/blobs/sha256-566b725534ea0e9824f844abe6a78e1ab6f7357f1efb549be94908cb681513bb",
+          "size": 829,
+          "sha256": "566b725534ea0e9824f844abe6a78e1ab6f7357f1efb549be94908cb681513bb"
+        }
+      ]
+    },
+    "at": "2026-12-12T02:58:06.665356+01:00"
+  },
+  "ministral-3-8b": {
+    "status": "complete",
+    "model": {
+      "id": "ministral-3-8b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "ministral-3:8b",
+      "url": "https://ollama.com/library/ministral-3:8b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/ministral-3/8b",
+      "manifest_sha256": "7b4d1edb7627cfc6184399c32e7427c8c20312bad408b562be03c61a91a5e05e",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-22eb5c960e5fcd76cb4916c43224d8589813f3ce02d8707164b807c16210aff6",
+          "size": 514,
+          "sha256": "22eb5c960e5fcd76cb4916c43224d8589813f3ce02d8707164b807c16210aff6"
+        },
+        {
+          "path": "ollama/blobs/sha256-3ea32f882c990baebcfe6ab5cda2e3167d54ab16d7937c0b9aa3db11aba01574",
+          "size": 6022221312,
+          "sha256": "3ea32f882c990baebcfe6ab5cda2e3167d54ab16d7937c0b9aa3db11aba01574"
+        },
+        {
+          "path": "ollama/blobs/sha256-5b74c26b9e0b6358e73d0a7eb2f955105097e7bd10b45fa0d2a50f0a906e0798",
+          "size": 3413,
+          "sha256": "5b74c26b9e0b6358e73d0a7eb2f955105097e7bd10b45fa0d2a50f0a906e0798"
+        },
+        {
+          "path": "ollama/blobs/sha256-43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+          "size": 11356,
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        },
+        {
+          "path": "ollama/blobs/sha256-e0daf17ff83eace4813f9e8554b262f6cc33ad880ff8df41a156ff9ef5522ddb",
+          "size": 21,
+          "sha256": "e0daf17ff83eace4813f9e8554b262f6cc33ad880ff8df41a156ff9ef5522ddb"
+        },
+        {
+          "path": "ollama/blobs/sha256-1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71",
+          "size": 858,
+          "sha256": "1922accd5827ebe6829e536369195db25eaf664528dc66206d646ea3bb386b71"
+        }
+      ]
+    },
+    "at": "2026-12-12T03:06:14.063343+01:00"
+  },
+  "bonsai-2-9b": {
+    "status": "complete",
+    "model": {
+      "id": "bonsai-2-9b",
+      "kind": "ollama",
+      "group": "mid",
+      "tag": "bonsai-2:9b",
+      "url": "https://ollama.com/library/bonsai-2:9b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/bonsai-2/9b",
+      "manifest_sha256": "6ea5eb67057f4b0287c9e765043fb3cb756b9ec0c18c7e19ea932d0f3e25eb0f",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-8772375a0117de86bcbc7fd5afc40e99de6dcf97ead47b129c8de893e11bfaad",
+          "size": 175,
+          "sha256": "8772375a0117de86bcbc7fd5afc40e99de6dcf97ead47b129c8de893e11bfaad"
+        },
+        {
+          "path": "ollama/blobs/sha256-1f884aa56aacd2bbbb2e4b7abaead2b1102b74a9c75a23fc33dab916813a384d",
+          "size": 2556640128,
+          "sha256": "1f884aa56aacd2bbbb2e4b7abaead2b1102b74a9c75a23fc33dab916813a384d"
+        },
+        {
+          "path": "ollama/blobs/sha256-e0cb6f6988cea323ef798cd77d019bbb819af75582f034eaab0e7232314953db",
+          "size": 624229664,
+          "sha256": "e0cb6f6988cea323ef798cd77d019bbb819af75582f034eaab0e7232314953db"
+        },
+        {
+          "path": "ollama/blobs/sha256-bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec",
+          "size": 10140,
+          "sha256": "bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec"
+        },
+        {
+          "path": "ollama/blobs/sha256-36dac10a82baa7818d62be063acddfb65ced55a69d36ed7d5080dec9f37847e5",
+          "size": 63,
+          "sha256": "36dac10a82baa7818d62be063acddfb65ced55a69d36ed7d5080dec9f37847e5"
+        },
+        {
+          "path": "ollama/blobs/sha256-c8b5462f8688647fe0b53568e3c00181ada5f05300aa4bf00695f2902f4d388e",
+          "size": 985,
+          "sha256": "c8b5462f8688647fe0b53568e3c00181ada5f05300aa4bf00695f2902f4d388e"
+        }
+      ]
+    },
+    "at": "2026-12-12T03:10:34.093545+01:00"
+  },
+  "minicpm5-15b-a2.5b": {
+    "status": "complete",
+    "model": {
+      "id": "minicpm5-15b-a2.5b",
+      "kind": "gguf",
+      "group": "large",
+      "repo": "bartowski/MiniCPM5-15B-A2.5B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF",
+      "api": "https://huggingface.co/api/models/bartowski/MiniCPM5-15B-A2.5B-GGUF?blobs=true",
+      "filename": "MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF/resolve/main/MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+      "note": ""
+    },
+    "result": {
+      "revision": "8af4eab0f09d09d81cfcaaa5b6e6b85be3ee128a",
+      "files": [
+        {
+          "path": "gguf/minicpm5-15b-a2.5b/MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+          "size": 9775936800,
+          "sha256": "ccf8adba767a0a9ab9314379fb6f0d73ccb099e65491879b9f7386a7f6100b27",
+          "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF/resolve/8af4eab0f09d09d81cfcaaa5b6e6b85be3ee128a/MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+          "upstream_sha256": "ccf8adba767a0a9ab9314379fb6f0d73ccb099e65491879b9f7386a7f6100b27"
+        }
+      ]
+    },
+    "at": "2026-12-12T03:24:07.280511+01:00"
+  },
+  "gemma4-26b": {
+    "status": "complete",
+    "model": {
+      "id": "gemma4-26b",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "gemma4:26b",
+      "url": "https://ollama.com/library/gemma4:26b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/gemma4/26b",
+      "manifest_sha256": "f41a5c94232a4dd8a65addc45ca83548dd3556c2090849777d0243c7c3d0b252",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-cd16db7156ed565454ebd05c77012323f4df73ab8d80d28519cc3afe57426b89",
+          "size": 242,
+          "sha256": "cd16db7156ed565454ebd05c77012323f4df73ab8d80d28519cc3afe57426b89"
+        },
+        {
+          "path": "ollama/blobs/sha256-7e78b02d928be76d0db72d23ba011aeae7fcdd9488358fd83741a8fd10b8556d",
+          "size": 1194828128,
+          "sha256": "7e78b02d928be76d0db72d23ba011aeae7fcdd9488358fd83741a8fd10b8556d"
+        },
+        {
+          "path": "ollama/blobs/sha256-a8bdd07a49b895083bb1420bb895ad9ab3e3b8f7d5cc42c7582ca0fa765eede2",
+          "size": 17074419072,
+          "sha256": "a8bdd07a49b895083bb1420bb895ad9ab3e3b8f7d5cc42c7582ca0fa765eede2"
+        },
+        {
+          "path": "ollama/blobs/sha256-491f38afe0eb215a819c085110255fcebd6c68b4cc8e0f29168324ef3f913e32",
+          "size": 461766752,
+          "sha256": "491f38afe0eb215a819c085110255fcebd6c68b4cc8e0f29168324ef3f913e32"
+        },
+        {
+          "path": "ollama/blobs/sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13,
+          "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+        },
+        {
+          "path": "ollama/blobs/sha256-a66d4e37329585c918619de71e426057186cb725fbe572e7f28e498077798d52",
+          "size": 11358,
+          "sha256": "a66d4e37329585c918619de71e426057186cb725fbe572e7f28e498077798d52"
+        },
+        {
+          "path": "ollama/blobs/sha256-2365fbb6d97bf654fdda0353b7505baa2254c662122cff0f153e4b47e6220ded",
+          "size": 64,
+          "sha256": "2365fbb6d97bf654fdda0353b7505baa2254c662122cff0f153e4b47e6220ded"
+        },
+        {
+          "path": "ollama/blobs/sha256-ed3c4359df980cb0b74949ea6a8a5089a6ec87fbfe2bbe21d0529fc9f4c7013c",
+          "size": 470,
+          "sha256": "ed3c4359df980cb0b74949ea6a8a5089a6ec87fbfe2bbe21d0529fc9f4c7013c"
+        },
+        {
+          "path": "ollama/blobs/sha256-001e5dafc3c77684c2307ebc6ab8e336e10c9b18eca52acf547d72fc83c3ca8c",
+          "size": 1305,
+          "sha256": "001e5dafc3c77684c2307ebc6ab8e336e10c9b18eca52acf547d72fc83c3ca8c"
+        }
+      ]
+    },
+    "at": "2026-12-12T03:50:51.846286+01:00"
+  },
+  "gpt-oss-20b": {
+    "status": "complete",
+    "model": {
+      "id": "gpt-oss-20b",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "gpt-oss:20b",
+      "url": "https://ollama.com/library/gpt-oss:20b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/gpt-oss/20b",
+      "manifest_sha256": "a0b38d0b19f7c5dd3589e5e6598edfed41c81969d73f9e4774011c1328e9dad8",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-e103573196b6deeff79ec124b4131b4fad700cee60b584a8f9d689ffed115038",
+          "size": 139,
+          "sha256": "e103573196b6deeff79ec124b4131b4fad700cee60b584a8f9d689ffed115038"
+        },
+        {
+          "path": "ollama/blobs/sha256-8ecb5d4ad6172c63f9cbf1a07a04e525985a8a11a6e516da02b674c4010de716",
+          "size": 13793422816,
+          "sha256": "8ecb5d4ad6172c63f9cbf1a07a04e525985a8a11a6e516da02b674c4010de716"
+        },
+        {
+          "path": "ollama/blobs/sha256-fa6710a93d78da62641e192361344be7a8c0a1c3737f139cf89f20ce1626b99c",
+          "size": 7240,
+          "sha256": "fa6710a93d78da62641e192361344be7a8c0a1c3737f139cf89f20ce1626b99c"
+        },
+        {
+          "path": "ollama/blobs/sha256-f60356777647e927149cbd4c0ec1314a90caba9400ad205ddc4ce47ed001c2d6",
+          "size": 11353,
+          "sha256": "f60356777647e927149cbd4c0ec1314a90caba9400ad205ddc4ce47ed001c2d6"
+        },
+        {
+          "path": "ollama/blobs/sha256-d8ba2f9a17b3bbdeb5690efaa409b3fcb0b56296a777c7a69c78aa33bbddf182",
+          "size": 18,
+          "sha256": "d8ba2f9a17b3bbdeb5690efaa409b3fcb0b56296a777c7a69c78aa33bbddf182"
+        },
+        {
+          "path": "ollama/blobs/sha256-f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+          "size": 1051,
+          "sha256": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe"
+        }
+      ]
+    },
+    "at": "2026-12-12T04:09:30.327778+01:00"
+  },
+  "qwen3-30b-instruct": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3-30b-instruct",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "qwen3:30b-a3b-instruct-2507-q4_K_M",
+      "url": "https://ollama.com/library/qwen3:30b-a3b-instruct-2507-q4_K_M",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3/30b-a3b-instruct-2507-q4_K_M",
+      "manifest_sha256": "0651621c220db94a81cb120351412437d70c86467fee697ef9ebc29ee1e0d99c",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-8c26ae310182f66177629760bd587cf4f129d9d40ad9eb907bcbabe5be45c03b",
+          "size": 494,
+          "sha256": "8c26ae310182f66177629760bd587cf4f129d9d40ad9eb907bcbabe5be45c03b"
+        },
+        {
+          "path": "ollama/blobs/sha256-78b329e716e7e9775973d392cd132b1f1ff1c8287a992887caeb6fd6c56ba9cc",
+          "size": 18556685856,
+          "sha256": "78b329e716e7e9775973d392cd132b1f1ff1c8287a992887caeb6fd6c56ba9cc"
+        },
+        {
+          "path": "ollama/blobs/sha256-eade0a07cac7712787bbce23d12f9306adb4781d873d1df6e16f7840fa37afec",
+          "size": 1379,
+          "sha256": "eade0a07cac7712787bbce23d12f9306adb4781d873d1df6e16f7840fa37afec"
+        },
+        {
+          "path": "ollama/blobs/sha256-d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+          "size": 11338,
+          "sha256": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12"
+        },
+        {
+          "path": "ollama/blobs/sha256-0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a",
+          "size": 119,
+          "sha256": "0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a"
+        },
+        {
+          "path": "ollama/blobs/sha256-19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe",
+          "size": 860,
+          "sha256": "19e422b0231392335cfc49cfd172de7034bb1aeabb08aa307cce745c60b272fe"
+        }
+      ]
+    },
+    "at": "2026-12-12T04:35:36.792355+01:00"
+  },
+  "qwen3.6-35b": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3.6-35b",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "qwen3.6:35b",
+      "url": "https://ollama.com/library/qwen3.6:35b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3.6/35b",
+      "manifest_sha256": "0045084c714238cfcba2f06e6ce1112dacc299798b34535196efd7f04ae8ec4f",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-99afa5bbf1e7038bda7d028e100ee76b7337c943468d52590de3282db7b52adb",
+          "size": 220,
+          "sha256": "99afa5bbf1e7038bda7d028e100ee76b7337c943468d52590de3282db7b52adb"
+        },
+        {
+          "path": "ollama/blobs/sha256-d372de8e934898a59e6ccfabc3368474711384d8f1fd4d22d87a3f0a45400cdc",
+          "size": 21718480960,
+          "sha256": "d372de8e934898a59e6ccfabc3368474711384d8f1fd4d22d87a3f0a45400cdc"
+        },
+        {
+          "path": "ollama/blobs/sha256-a62390d25b4b4a2d8afd7cc3c90021c11935c1fdd48d7cb0723ab71cd02a598e",
+          "size": 902821728,
+          "sha256": "a62390d25b4b4a2d8afd7cc3c90021c11935c1fdd48d7cb0723ab71cd02a598e"
+        },
+        {
+          "path": "ollama/blobs/sha256-5f3a3c817e78f5b8a4ad2d2c458a3e4b2cce470d6c12642c4eeb12cb8a9bf51d",
+          "size": 11357,
+          "sha256": "5f3a3c817e78f5b8a4ad2d2c458a3e4b2cce470d6c12642c4eeb12cb8a9bf51d"
+        },
+        {
+          "path": "ollama/blobs/sha256-ce44c0f3ca1f7a126724e5285be7e1afdab202186c6379515ab0c1ffd40d3ecc",
+          "size": 116,
+          "sha256": "ce44c0f3ca1f7a126724e5285be7e1afdab202186c6379515ab0c1ffd40d3ecc"
+        },
+        {
+          "path": "ollama/blobs/sha256-86b2d171ce90bbb2dcb081933565ec867ce523cdd274bd24c8cf1ef9185feb4f",
+          "size": 470,
+          "sha256": "86b2d171ce90bbb2dcb081933565ec867ce523cdd274bd24c8cf1ef9185feb4f"
+        },
+        {
+          "path": "ollama/blobs/sha256-a7eb95c53bcf96b4bdd008d0fab4a5dac88047d9c1a7a9ab88ed453423fbd87c",
+          "size": 1058,
+          "sha256": "a7eb95c53bcf96b4bdd008d0fab4a5dac88047d9c1a7a9ab88ed453423fbd87c"
+        }
+      ]
+    },
+    "at": "2026-12-12T05:08:06.334826+01:00"
+  },
+  "ornith-1.5-35b": {
+    "status": "complete",
+    "model": {
+      "id": "ornith-1.5-35b",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "ornith-1.5:35b",
+      "url": "https://ollama.com/library/ornith-1.5:35b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/ornith-1.5/35b",
+      "manifest_sha256": "be3b867fd77b8df15007385f440ff351af1259369f83dcf862d62f4ccf591860",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-939144b8925669fddafbb36f9624959d4ac36955f9654af808d43dc87a613834",
+          "size": 160,
+          "sha256": "939144b8925669fddafbb36f9624959d4ac36955f9654af808d43dc87a613834"
+        },
+        {
+          "path": "ollama/blobs/sha256-aaeb640f98a892980ef54876024293cc8d6987a86523aa1b947ffa9274ef800a",
+          "size": 21713462848,
+          "sha256": "aaeb640f98a892980ef54876024293cc8d6987a86523aa1b947ffa9274ef800a"
+        },
+        {
+          "path": "ollama/blobs/sha256-d9ce31026d1cb1f3f8d5152e2e2a014d9d2b302b6c93a7dc07bb0a0487f52837",
+          "size": 902822016,
+          "sha256": "d9ce31026d1cb1f3f8d5152e2e2a014d9d2b302b6c93a7dc07bb0a0487f52837"
+        },
+        {
+          "path": "ollama/blobs/sha256-9f3b89b2521908dd2e6f7a11fa368e62c8f89e1075f22604e4d1a76dd1240fcc",
+          "size": 612,
+          "sha256": "9f3b89b2521908dd2e6f7a11fa368e62c8f89e1075f22604e4d1a76dd1240fcc"
+        }
+      ]
+    },
+    "at": "2026-12-12T05:40:32.747416+01:00"
+  },
+  "nemotron-lightning-30b": {
+    "status": "complete",
+    "model": {
+      "id": "nemotron-lightning-30b",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "nemotron-3.5-lightning:30b",
+      "url": "https://ollama.com/library/nemotron-3.5-lightning:30b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/nemotron-3.5-lightning/30b",
+      "manifest_sha256": "8b13a23d5bd07ff5293fb2466a4fc8808825e8f59a5a924880e19863e380273e",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-7101a4a1d9e30ce87a71265e93215173f5e4cc84883e5cf1ef88862547f31fcd",
+          "size": 250,
+          "sha256": "7101a4a1d9e30ce87a71265e93215173f5e4cc84883e5cf1ef88862547f31fcd"
+        },
+        {
+          "path": "ollama/blobs/sha256-5c19f6282f4fc51cb114cb6c876d70ca2fc3b9cf0fbd0a018d9908f4fe1f63b3",
+          "size": 25430738944,
+          "sha256": "5c19f6282f4fc51cb114cb6c876d70ca2fc3b9cf0fbd0a018d9908f4fe1f63b3"
+        },
+        {
+          "path": "ollama/blobs/sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+          "size": 13,
+          "sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315"
+        },
+        {
+          "path": "ollama/blobs/sha256-215a3316f0f10bebc2c8d5b6426d1c6ad06e162187df10e043bafed246894d9a",
+          "size": 10127,
+          "sha256": "215a3316f0f10bebc2c8d5b6426d1c6ad06e162187df10e043bafed246894d9a"
+        },
+        {
+          "path": "ollama/blobs/sha256-70636fb8b15a698d6454ff1bc952c9b4e9cc3c139ca18ab8639e2514ac71f351",
+          "size": 53,
+          "sha256": "70636fb8b15a698d6454ff1bc952c9b4e9cc3c139ca18ab8639e2514ac71f351"
+        },
+        {
+          "path": "ollama/blobs/sha256-14b60fc9180435d4b7b7f3ae522eb5bbe46fde4d39bbe32b45efcea8c7b9cd3a",
+          "size": 470,
+          "sha256": "14b60fc9180435d4b7b7f3ae522eb5bbe46fde4d39bbe32b45efcea8c7b9cd3a"
+        },
+        {
+          "path": "ollama/blobs/sha256-e6905fffe2e2d9bbe325a9a2d2e074e3bd32683721bc6dfba409dede2f17f4dc",
+          "size": 1001,
+          "sha256": "e6905fffe2e2d9bbe325a9a2d2e074e3bd32683721bc6dfba409dede2f17f4dc"
+        }
+      ]
+    },
+    "at": "2026-12-12T06:17:16.185951+01:00"
+  },
+  "bonsai-2.5-27b": {
+    "status": "complete",
+    "model": {
+      "id": "bonsai-2.5-27b",
+      "kind": "gguf",
+      "group": "large",
+      "repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "quant": "PQ2_0",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "api": "https://huggingface.co/api/models/prism-ml/Ternary-Bonsai-2.5-27B-GGUF?blobs=true",
+      "filename": "Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+      "download_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/main/Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+      "note": "Experimental native ternary format; check Ollama compatibility."
+    },
+    "result": {
+      "revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+      "files": [
+        {
+          "path": "gguf/bonsai-2.5-27b/Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+          "size": 7253354848,
+          "sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+          "upstream_sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85"
+        }
+      ]
+    },
+    "at": "2026-12-12T06:27:05.244699+01:00"
+  },
+  "glm-4.7-flash": {
+    "status": "complete",
+    "model": {
+      "id": "glm-4.7-flash",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "glm-4.7-flash:latest",
+      "url": "https://ollama.com/library/glm-4.7-flash:latest",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/glm-4.7-flash/latest",
+      "manifest_sha256": "e1e233835e36cd0ebaa63cd554eb14c4b2abd50480e11972f348fbe500195d7f",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-89d1ec0bb8381384b592647db2b6dd223e6ddc59fa3991ba940afd867540a9b8",
+          "size": 486,
+          "sha256": "89d1ec0bb8381384b592647db2b6dd223e6ddc59fa3991ba940afd867540a9b8"
+        },
+        {
+          "path": "ollama/blobs/sha256-9eba2761cf0b88b8bc11a065a7b5b47f1b13ce820e8e492cb1010b450f9ec950",
+          "size": 19019269280,
+          "sha256": "9eba2761cf0b88b8bc11a065a7b5b47f1b13ce820e8e492cb1010b450f9ec950"
+        },
+        {
+          "path": "ollama/blobs/sha256-b1bca6ec8117a09783df643e500e7331c5d6ea79fe4ba4d29d9a256c2f794a83",
+          "size": 1068,
+          "sha256": "b1bca6ec8117a09783df643e500e7331c5d6ea79fe4ba4d29d9a256c2f794a83"
+        },
+        {
+          "path": "ollama/blobs/sha256-543c6a8262f92e6383f5ab7c13f8a55e8f4c2a00b5ecdf3822c6d5489ffd66b7",
+          "size": 63,
+          "sha256": "543c6a8262f92e6383f5ab7c13f8a55e8f4c2a00b5ecdf3822c6d5489ffd66b7"
+        },
+        {
+          "path": "ollama/blobs/sha256-4475827791a269b02c8ec49b1c3bc1abb5846bacf3fae015b75d33986322d8f6",
+          "size": 769,
+          "sha256": "4475827791a269b02c8ec49b1c3bc1abb5846bacf3fae015b75d33986322d8f6"
+        }
+      ]
+    },
+    "at": "2026-12-12T06:53:52.514137+01:00"
+  },
+  "lfm2.5-24b": {
+    "status": "complete",
+    "model": {
+      "id": "lfm2.5-24b",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "lfm2.5:24b",
+      "url": "https://ollama.com/library/lfm2.5:24b",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/lfm2.5/24b",
+      "manifest_sha256": "fbe6c362a68fb3e75b8a1b82931b07e02092eab0f835a4a6934b462a74e6e0d7",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-d5c879b664e12bc745dfbd1aa94e7b2138f4f5dfb5a8fd52677727d83553e1fb",
+          "size": 140,
+          "sha256": "d5c879b664e12bc745dfbd1aa94e7b2138f4f5dfb5a8fd52677727d83553e1fb"
+        },
+        {
+          "path": "ollama/blobs/sha256-d3334405b96228eb9908cdebb5c6194908f2da64282bda852afc3a3910c64e7d",
+          "size": 14526258464,
+          "sha256": "d3334405b96228eb9908cdebb5c6194908f2da64282bda852afc3a3910c64e7d"
+        },
+        {
+          "path": "ollama/blobs/sha256-058cb51ed3d592a7bf27945e31eb8a2657ea72c46b7a97672a4814a90786071c",
+          "size": 10576,
+          "sha256": "058cb51ed3d592a7bf27945e31eb8a2657ea72c46b7a97672a4814a90786071c"
+        },
+        {
+          "path": "ollama/blobs/sha256-9e29ce6e502b0642561c0fe224927eea954aba29538162d062abd65bc9673fdc",
+          "size": 53,
+          "sha256": "9e29ce6e502b0642561c0fe224927eea954aba29538162d062abd65bc9673fdc"
+        },
+        {
+          "path": "ollama/blobs/sha256-00a755688d0f0e0848bc967f84f28151a4d09a9a5e69c3750ef97a4e21a58fc8",
+          "size": 827,
+          "sha256": "00a755688d0f0e0848bc967f84f28151a4d09a9a5e69c3750ef97a4e21a58fc8"
+        }
+      ]
+    },
+    "at": "2026-12-12T07:14:24.151273+01:00"
+  },
+  "qwen3.8-27b": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3.8-27b",
+      "kind": "ollama",
+      "group": "large",
+      "tag": "qwen3.8:27b",
+      "url": "https://ollama.com/library/qwen3.8:27b",
+      "note": "Dense large model; likely slow, comparison only."
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/library/qwen3.8/27b",
+      "manifest_sha256": "b45285c1cc1fafaf0272e840a7b799cb11e1b4597c2dc47a2dc58a61942f408c",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-492b2922d38e553cabc2d319345644ed482874fbf5e5c9e4495cbf8e17b0cf5f",
+          "size": 215,
+          "sha256": "492b2922d38e553cabc2d319345644ed482874fbf5e5c9e4495cbf8e17b0cf5f"
+        },
+        {
+          "path": "ollama/blobs/sha256-ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+          "size": 931146016,
+          "sha256": "ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e"
+        },
+        {
+          "path": "ollama/blobs/sha256-f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+          "size": 16810714464,
+          "sha256": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d"
+        },
+        {
+          "path": "ollama/blobs/sha256-4c6a8e842ef0d8504549facfb03f1273a8d0022991519bc1888522cc1a5517d1",
+          "size": 11345,
+          "sha256": "4c6a8e842ef0d8504549facfb03f1273a8d0022991519bc1888522cc1a5517d1"
+        },
+        {
+          "path": "ollama/blobs/sha256-906ee87bde6cff7bf3c3b1550f55cbbec261e027187fbb9f511f908ffc418334",
+          "size": 114,
+          "sha256": "906ee87bde6cff7bf3c3b1550f55cbbec261e027187fbb9f511f908ffc418334"
+        },
+        {
+          "path": "ollama/blobs/sha256-e118e4d12a705129abfcd3076c3a420108987e7150c037a92515d3e0091e0eb1",
+          "size": 470,
+          "sha256": "e118e4d12a705129abfcd3076c3a420108987e7150c037a92515d3e0091e0eb1"
+        },
+        {
+          "path": "ollama/blobs/sha256-aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+          "size": 986,
+          "sha256": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813"
+        }
+      ]
+    },
+    "at": "2026-12-12T07:39:57.828543+01:00"
+  },
+  "qwen4-35b-iq2-code": {
+    "status": "complete",
+    "model": {
+      "id": "qwen4-35b-iq2-code",
+      "kind": "gguf",
+      "group": "experimental",
+      "repo": "Gamb3/Qwen4-35B-A3B-GGUF",
+      "quant": "IQ2-code",
+      "url": "https://huggingface.co/Gamb3/Qwen4-35B-A3B-GGUF",
+      "api": "https://huggingface.co/api/models/Gamb3/Qwen4-35B-A3B-GGUF?blobs=true",
+      "filename": "Qwen4-35B-A3B-IQ2-code.gguf",
+      "download_url": "https://huggingface.co/Gamb3/Qwen4-35B-A3B-GGUF/resolve/main/Qwen4-35B-A3B-IQ2-code.gguf",
+      "note": "Approx 20 GB including PLE; may need newer Ollama or unsupported import."
+    },
+    "result": {
+      "revision": "d072db9f8b410ce7d2f662ac53603b3aae925e71",
+      "files": [
+        {
+          "path": "gguf/qwen4-35b-iq2-code/Qwen4-35B-A3B-IQ2-code.gguf",
+          "size": 19971596032,
+          "sha256": "c7707cc19a59e984efe6b6e515750de00e52080bee074acd5aea1df9aec9edce",
+          "url": "https://huggingface.co/Gamb3/Qwen4-35B-A3B-GGUF/resolve/d072db9f8b410ce7d2f662ac53603b3aae925e71/Qwen4-35B-A3B-IQ2-code.gguf",
+          "upstream_sha256": "c7707cc19a59e984efe6b6e515750de00e52080bee074acd5aea1df9aec9edce"
+        }
+      ]
+    },
+    "at": "2026-12-13T00:08:34.417275+01:00"
+  },
+  "inkling-2-mini": {
+    "status": "complete",
+    "model": {
+      "id": "inkling-2-mini",
+      "kind": "gguf",
+      "group": "experimental",
+      "repo": "Xylolabs/Inkling-2-Mini-GGUF",
+      "quant": "Q3_K_M",
+      "url": "https://huggingface.co/Xylolabs/Inkling-2-Mini-GGUF",
+      "api": "https://huggingface.co/api/models/Xylolabs/Inkling-2-Mini-GGUF?blobs=true",
+      "filename": "Inkling-2-Mini-Q3_K_M.gguf",
+      "download_url": "https://huggingface.co/Xylolabs/Inkling-2-Mini-GGUF/resolve/main/Inkling-2-Mini-Q3_K_M.gguf",
+      "note": "New architecture; GGUF/Ollama support not proven."
+    },
+    "result": {
+      "revision": "1300a6b45cc8ab27f57530fd148aa8c5133c671d",
+      "files": [
+        {
+          "path": "gguf/inkling-2-mini/Inkling-2-Mini-Q3_K_M.gguf",
+          "size": 13631727584,
+          "sha256": "e18a387266e8fb1f14e222cd227dc7aad7dd3da3c2a9078b9dec44e626ca7057",
+          "url": "https://huggingface.co/Xylolabs/Inkling-2-Mini-GGUF/resolve/1300a6b45cc8ab27f57530fd148aa8c5133c671d/Inkling-2-Mini-Q3_K_M.gguf",
+          "upstream_sha256": "e18a387266e8fb1f14e222cd227dc7aad7dd3da3c2a9078b9dec44e626ca7057"
+        }
+      ]
+    },
+    "at": "2026-12-13T00:27:10.184880+01:00"
+  },
+  "qwen3.5-4b-abliterated": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3.5-4b-abliterated",
+      "kind": "gguf",
+      "group": "modified",
+      "repo": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
+      "api": "https://huggingface.co/api/models/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF?blobs=true",
+      "filename": null,
+      "download_url": null,
+      "note": ""
+    },
+    "result": {
+      "revision": "9d3aebb998fcf084086a3d1c60c31035fcfbf8e1",
+      "files": [
+        {
+          "path": "gguf/qwen3.5-4b-abliterated/Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+          "size": 2707514688,
+          "sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c",
+          "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF/resolve/9d3aebb998fcf084086a3d1c60c31035fcfbf8e1/Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+          "upstream_sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c"
+        }
+      ]
+    },
+    "at": "2026-12-13T00:30:51.872744+01:00"
+  },
+  "qwen3-4b-instruct-abliterated": {
+    "status": "complete",
+    "model": {
+      "id": "qwen3-4b-instruct-abliterated",
+      "kind": "ollama",
+      "group": "modified",
+      "tag": "huihui_ai/qwen3-abliterated:4b-instruct-2507-q4_K_M",
+      "url": "https://ollama.com/huihui_ai/qwen3-abliterated:4b-instruct-2507-q4_K_M",
+      "note": ""
+    },
+    "result": {
+      "manifest": "ollama/manifests/registry.ollama.ai/huihui_ai/qwen3-abliterated/4b-instruct-2507-q4_K_M",
+      "manifest_sha256": "47342ed6546c7fd80a9b909679ddd7cb0404669ae6c3b88ab90d30500fd59b6a",
+      "files": [
+        {
+          "path": "ollama/blobs/sha256-c31fa942d9ddd5242b53c611792bf5af3e4acae56d8f8f5ec6ce9397ff2dd087",
+          "size": 487,
+          "sha256": "c31fa942d9ddd5242b53c611792bf5af3e4acae56d8f8f5ec6ce9397ff2dd087"
+        },
+        {
+          "path": "ollama/blobs/sha256-0076337cd8bef914c39db19d894fcf6d577ec07aa19e9aeec2255879a971251c",
+          "size": 2497280480,
+          "sha256": "0076337cd8bef914c39db19d894fcf6d577ec07aa19e9aeec2255879a971251c"
+        },
+        {
+          "path": "ollama/blobs/sha256-636353bf6b2f3a81788e1e2d83a31e934123695d53aa0406273298c9b1b6a3d5",
+          "size": 1370,
+          "sha256": "636353bf6b2f3a81788e1e2d83a31e934123695d53aa0406273298c9b1b6a3d5"
+        },
+        {
+          "path": "ollama/blobs/sha256-d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+          "size": 11338,
+          "sha256": "d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12"
+        },
+        {
+          "path": "ollama/blobs/sha256-0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a",
+          "size": 119,
+          "sha256": "0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a"
+        },
+        {
+          "path": "ollama/blobs/sha256-826762c481c98d1bafaf17c1f8e91f657a4f0e016615e609a7f95f2ea40060f7",
+          "size": 982,
+          "sha256": "826762c481c98d1bafaf17c1f8e91f657a4f0e016615e609a7f95f2ea40060f7"
+        }
+      ]
+    },
+    "at": "2026-12-13T00:34:19.597421+01:00"
+  },
+  "mimo-9b-abliterated": {
+    "status": "complete",
+    "model": {
+      "id": "mimo-9b-abliterated",
+      "kind": "gguf",
+      "group": "modified",
+      "repo": "BoldingBuilds/Abliterated-MiMo-V2.6-Distill-Qwen-9B-GGUF",
+      "quant": "Q4_K_M",
+      "url": "https://huggingface.co/BoldingBuilds/Abliterated-MiMo-V2.6-Distill-Qwen-9B-GGUF",
+      "api": "https://huggingface.co/api/models/BoldingBuilds/Abliterated-MiMo-V2.6-Distill-Qwen-9B-GGUF?blobs=true",
+      "filename": "MiMo-V2.6-Distill-Qwen-9B-Abliterated-Q4_K_M.gguf",
+      "download_url": "https://huggingface.co/BoldingBuilds/Abliterated-MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/main/MiMo-V2.6-Distill-Qwen-9B-Abliterated-Q4_K_M.gguf",
+      "note": "Publisher labels quant untested."
+    },
+    "result": {
+      "revision": "036d46331b5ef633654ff516e73973e81c8eca79",
+      "files": [
+        {
+          "path": "gguf/mimo-9b-abliterated/MiMo-V2.6-Distill-Qwen-9B-Abliterated-Q4_K_M.gguf",
+          "size": 5629105280,
+          "sha256": "8798617e1da0b324a7d4c04659c59bb8f712dd5a7332b4703a5a2875d977ecf2",
+          "url": "https://huggingface.co/BoldingBuilds/Abliterated-MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/036d46331b5ef633654ff516e73973e81c8eca79/MiMo-V2.6-Distill-Qwen-9B-Abliterated-Q4_K_M.gguf",
+          "upstream_sha256": "8798617e1da0b324a7d4c04659c59bb8f712dd5a7332b4703a5a2875d977ecf2"
+        }
+      ]
+    },
+    "at": "2026-12-13T00:41:55.553574+01:00"
+  }
+}
