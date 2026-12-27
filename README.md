@@ -1,4 +1,4 @@
-# Local LLM Benchmark v5.1
+# Local LLM Benchmark
 
 **How useful are local language models as personal assistants on an older 8 GB GPU?**
 
